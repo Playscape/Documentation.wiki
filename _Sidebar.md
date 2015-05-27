@@ -4,8 +4,8 @@
 
 [**Step 2, Import Google Play Services**](Unity-Integration-Guide#step2)
 
-[**Step 3, Configure the plugin**](Unity-Integration-Guiden#step3)
+[**Step 3, Configure the plugin**](Unity-Integration-Guide#step3)
 
-[**Step 4, Adding Required Prefabs**](Unity-Integration-Guiden#step4)
+[**Step 4, Adding Required Prefabs**](Unity-Integration-Guide#step4)
 
-[**Step 5, Add a "more game" icon in your main menu**](Unity-Integration-Guiden#step5)
+[**Step 5, Add a "more game" icon**](Unity-Integration-Guide#step5)
