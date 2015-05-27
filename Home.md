@@ -1,6 +1,6 @@
 Welcome to Playscape Documentation Center.
 
-This wiki is the main source of documentation for developers working with Playscape Publishing Kit. If you are unfamiliar with our services, we recommend that you visit [Playscape Exchange website](http://exchange.playscape.com/).
+This wiki is the main source of documentation for developers working with Playscape Publishing Kit. If you are unfamiliar with our services, we recommend that you visit [Playscape Exchange Website](http://exchange.playscape.com/).
 
 ## Quick navigation
 
