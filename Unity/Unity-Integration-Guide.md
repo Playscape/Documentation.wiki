@@ -59,7 +59,8 @@ This is the bootstrap GameObject of the kit, it will perform required initializa
 
 <br></br>
 <a name="step5" />
-##Step 5, Add a "more game" icon
+##Step 5, Integrate Playscape Exchange
+TODO: Write some text about tapping into the exchange network
 
 <a name="step6" />
 ##Step 6, Building your game
