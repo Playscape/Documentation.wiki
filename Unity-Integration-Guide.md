@@ -41,10 +41,11 @@ It is required to integrate the Google Play Services, this is due to the usage o
 ##Step 3, Configure the plugin
 `TODO: add an explanation about adding the API key`
 
-The API Key is created when you configure your application in the [Playscape Exchange Portal](http://exchange.playscape.com).<br></br>
+The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com).<br></br>
 To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
+<br></br>
 <img src="./Images/APIKey.png" />
-
+<br></br>
 [Back to top](#top)
 
 <br></br>
