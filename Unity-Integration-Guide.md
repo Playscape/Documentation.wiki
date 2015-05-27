@@ -5,7 +5,7 @@
 ## Intro
 |   |   |                        
 |---|---|
-| **This document describes the procedure of integrating Playscape Publishing Kit  for Unity into your Android game. After this simple process you will be able to enjoy Playscape our distribution and optimization services** |  [<img src="http://exchange.playscape.com/wp-content/uploads/2015/03/phones.png">](Unity-documentation)
+| **This document describes the procedure of integrating Playscape Publishing Kit  for Unity into your Android game. After this simple process you will be able to enjoy Playscape our distribution and optimization services** |  [<img src="http://exchange.playscape.com/wp-content/uploads/2015/03/phones.png" width="2000px">](Unity-documentation)
 
 
 > **NOTES:**
