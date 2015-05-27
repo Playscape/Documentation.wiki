@@ -19,7 +19,7 @@
 In order to add the Publishing Kit to your game please follow the following steps:
 
 **1.** Unzip the SDK files to a temporary folder<br></br>
-**2.** Import _StartAppAndroidUnitySDK-x.x.x.unitypackage_ as a Custom Package (or drag and drop it to your "Assets" folder under the "Project" Window)
+**2.** Import _PlayscapePublishingKit-x.x.x.unitypackage_ as a Custom Package (or drag and drop it to your "Assets" folder under the "Project" Window)
 
 <img src="./unity/images/unity-android-import-package.png" />
 
