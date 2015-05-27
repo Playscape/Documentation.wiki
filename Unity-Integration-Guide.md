@@ -51,8 +51,10 @@ To get your API key click on the Apps tab After logging in, Your the API Key is 
 <br></br>
 <a name="step4" />
 ##Step 4, Adding Required Prefabs
-From the project's browser, drag and drop the PlayscapeManager prefab from the Plugins/Playscape/Resources directory into the Hierarchy of your first scene. This is the bootstrap GameObject of the kit, it will perform required initialization.
-
+From the project's browser, drag and drop the PlayscapeManager prefab from the Plugins/Playscape/Resources directory into the Hierarchy of your first scene. 
+<img src="./Images/AddPrefab.png" />
+This is the bootstrap GameObject of the kit, it will perform required initialization.
+<br></br>
 [Back to top](#top)
 
 <br></br>
