@@ -63,6 +63,9 @@ This is the bootstrap GameObject of the kit, it will perform required initializa
 
 <a name="step6" />
 ##Step 6, Building your game
+### Building for Android
+
+### Building for iOS
 
 
 [Back to top](#top)
