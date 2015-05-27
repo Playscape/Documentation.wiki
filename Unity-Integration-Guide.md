@@ -43,7 +43,7 @@ It is required to integrate the Google Play Services, this is due to the usage o
 
 The API Key is created when you configure your application in the [Playscape Exchange Portal](http://exchange.playscape.com).<br></br>
 To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
-<img src="./images/APIKey.png" />
+<img src="./Images/APIKey.png" />
 
 [Back to top](#top)
 
