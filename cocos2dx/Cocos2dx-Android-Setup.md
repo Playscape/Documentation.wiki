@@ -29,15 +29,7 @@ You must set the following environment variables
 1. Repeat the same process for the cocos2dx Android lib project, it is located in %COCOS2DX_ROOT%/cocos2dx/platform/android/java
 1. [[Your_Project]] must reference both PlayscapePublishingKitX and libcocos2dx –
 right click [[Your_Project]], go to Properties, choose Android from the left pane and on the right, remove any broken references (the ones with red X). Click Add… and add PlayscapePublishingKitX, libcocos2dx and google-play-services_lib. <img src="./cocos2dx/images/android_eclipse_import_projects_2.png">
-
-[Back to top](#top)
-
-<a name="step3" />
-##Step 3, Configure the project
-
-1. Copy PlayscapePubkitCocos2D-X/proj.android/TemplateManifestTemplate.xml into [[Your_Project_Root]]/proj.android  and rename it to AndroidManifest.xml
-1. Edit the manifest you just copied and replace all instances of PACKAGE_NAME with the name of the package of the game, e.g in our case org.cocos2dx.simplegame.
-1. Edit SimpleGame/proj.android/jni/Android.mk:
+1. Edit [[Your Project]]/proj.android/jni/Android.mk:
   1.	LOCAL_C_INCLUDES add path to PlayscapePubkitCocos2D-X/include
   1.	LOCAL_SHARED_LIBRARIES add these libs: playscape_pubkit_cocos2dx_shared gnustl_shared (Figure ‎8 5- Android.mk 2).
   1.	Add PlayscapePubkitCocos2D-X/proj.android/prebuilt to ndk modules import path (Figure ‎8 5- Android.mk 3).
@@ -46,3 +38,28 @@ right click [[Your_Project]], go to Properties, choose Android from the left pan
 1. The project is now integrated!
 
 [Back to top](#top)
+
+<a name="step3" />
+##Step 3, Configure the project
+
+1. Configure the manifest
+  1. Copy PlayscapePubkitCocos2D-X/proj.android/TemplateManifestTemplate.xml into [[Your_Project_Root]]/proj.android  and rename it to AndroidManifest.xml
+  1. Edit the manifest you just copied and replace all instances of PACKAGE_NAME with the name of the package of the game, e.g in our case org.cocos2dx.simplegame.
+1. Configure the build
+  1. Copy PlayscapePubkitCocos2D-X/build/custom_rules.xml to your project home. Merge the custom_rules.xml file with your own file.
+  1. Open your ant.properties file and add the following keys:
+
+```C#
+// The API key identifies your title in Playscape's backend. 
+// You can retrieve the API Key from Playscape's dashboards
+api.key=Y1ROp0kVhFF7h61Go3PzFQS3aEUGxFMt          
+// Should be false by default - unless you know what you're doing
+playscape.debug=false
+// Our api endpoint
+base.url=https://api.playscapecom/
+```
+
+ The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com). To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
+<br></br>
+<img src="./Images/APIKey.png" />
+<br></br>
