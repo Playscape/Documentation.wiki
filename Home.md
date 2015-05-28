@@ -6,4 +6,4 @@ This wiki is the main source of documentation for developers working with Playsc
 
 | Unity| Cocos2d-x | Support                       
 |---|---|---
-| [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/unity3d.jpg" width="240px" height="180px">](Unity-Integration-Guide) | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/cocos2dx.png" width="240px"  height="180px">](iOS-documentation)| [<img src="https://raw.githubusercontent.com/wiki/StartApp-SDK/Documentation/images/support-icon.png" width="117px" height="115px">](mailto:support@playscape.com) 
+| [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/unity3d.jpg" width="240px" height="180px">](Unity-Integration-Guide) | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/cocos2dx.png" width="240px"  height="180px">](Cocos2dx-Integration-Guide)| [<img src="https://raw.githubusercontent.com/wiki/StartApp-SDK/Documentation/images/support-icon.png" width="117px" height="115px">](mailto:support@playscape.com) 

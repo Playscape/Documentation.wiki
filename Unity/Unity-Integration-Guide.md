@@ -5,7 +5,7 @@
 ## Intro
 |   |   |                        
 |---|---|
-| **This document describes the procedure of integrating Playscape Publishing Kit  for Unity into your Android game. After this simple process you will be able to enjoy Playscape distribution and optimization services** |  [<img src="http://exchange.playscape.com/wp-content/uploads/2015/03/phones.png" width="2000px">](Unity-documentation)
+| **This document describes the procedure of integrating Playscape Publishing Kit  for Unity into your game. After this simple process you will be able to enjoy Playscape distribution and optimization services** |  [<img src="http://exchange.playscape.com/wp-content/uploads/2015/03/phones.png" width="2000px">](Unity-documentation)
 
 
 > **NOTES:**
@@ -59,7 +59,14 @@ This is the bootstrap GameObject of the kit, it will perform required initializa
 
 <br></br>
 <a name="step5" />
-##Step 5, Add a "more game" icon in your main menu
+##Step 5, Integrate Playscape Exchange
+TODO: Write some text about tapping into the exchange network
+
+<a name="step6" />
+##Step 6, Building your game
+### Building for Android
+
+### Building for iOS
 
 
 [Back to top](#top)
