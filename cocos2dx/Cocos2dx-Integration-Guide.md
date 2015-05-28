@@ -12,8 +12,8 @@
 > - Please note that you need an active account before you can integrate the Publishing Kit
 > - The plugin was tested against Cocos2D-X 2.2.3.
 > - In iOS, the static libraries of the plugin are linked against stdc++ STL.
-> - In Android the static libraries are linked against a shared version of gnustl to avoid overhead.
-> - If you have any questions, please contact us via [support@playscape.com](mailto:support@playscape.com). We chose those versions of STL due to Unity being linked against stdc++ in iOS, otherwise Unity's linkage will fail. 
+> - In Android the static libraries are linked against a shared version of gnustl to avoid overhead.We chose those versions of STL due to Unity being linked against stdc++ in iOS, otherwise Unity's linkage will fail. 
+> - If you have any questions, please contact us via [support@playscape.com](mailto:support@playscape.com). 
 
 
 <br></br>
