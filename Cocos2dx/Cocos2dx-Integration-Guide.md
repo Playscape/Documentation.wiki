@@ -20,7 +20,7 @@
 <a name="step1" />
 ##Step 1, Setup your environment
 The plugin supports both Android and iOS. However, Playscape Exchange, is only supported for Android OS. The figure below provides a visual view of the plugin's structure
-<img src="./images/directory_structure.png">
+<img src="./Cocos2dx/images/directory_structure.png">
 
 * To setup your environment for Android please follow the [**Android Setup Guid**](Cocos2dx-Android-Setup)
 * To setup your environment for iOS please follow the [**iOS Setup Guid**](Cocos2dx-iOS-Setup)
