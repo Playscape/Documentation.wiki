@@ -31,7 +31,7 @@ using Playscape.Catalog;
 ```
 
 Then, where the your code handles the click operation add the following call to display the catalog
-```cp#
+```C#
 Catalog.get_Instance.showCatalog();
 ```
 > **IMPORTANT NOTE:**
