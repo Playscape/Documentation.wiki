@@ -3,7 +3,7 @@
 **Latest version: 1.6.0**
 <br></br>
 ## Intro
-In this tutorial we'll be integrating setting up the plugin with your Unity project
+In this tutorial we'll be setting up the plugin with your Unity project
 
 > **NOTES:**
 > - Please note that you need an active account before you can integrate the Publishing Kit
