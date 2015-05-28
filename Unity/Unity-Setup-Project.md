@@ -69,6 +69,17 @@ This is the bootstrap GameObject of the kit, it will perform required initializa
 <img src="./Unity/images/unity_build_screen.png" />
 
 ### Building for iOS
+1. In Unity Editor, go to the menu File >Build Settings… 
+1. Check Development Build
+1. Click on Build choose a path, once the sources are ready compile in Xcode 5.x.
+<img src="./Unity/images/unity_ios_build_screen.png" />
 
+> **iOS specific Notes:**
+> - When the build is ready, the publishing kit tries to patch the output xcode project, in case you fail to compile on iOS due to linking errors you need to make sure that the following libs are linked with your game:
 
+<img src="./Unity/images/unity_ios_notes.png" />
+
+1. Open Build Phases by clicking on your project on the left pane.
+1. Click the (4) + if and add (1) AdSupport.framework and (2) CoreLocation.framework if missing.
+1. Make CoreLocation.framework status set to (3) Optional
 [Back to top](#top)
