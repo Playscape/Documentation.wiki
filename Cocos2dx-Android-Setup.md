@@ -24,3 +24,5 @@ You must set the following environment variables
 1. Open Eclipse and choose File > Import from the Import dialog expand Android and choose Existing Android Code Into Workspace. Click Next.
 
 <img src="./cocos2dx/images/android_eclipse_preparing_workspace.png">
+1. In the Import Projects dialog, enter the path to the directory in which you put the project and click the Refresh button.
+<img src="./cocos2dx/images/android_eclipse_import_projects.png">
