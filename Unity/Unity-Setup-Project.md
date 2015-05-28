@@ -35,7 +35,7 @@ It is required to integrate the Google Play Services, this is due to the usage o
 ##Step 3, Configure the plugin
 1. In Unity editor, go to the menu Window > Playscape Publishing Kit Configuration…
 1. Configure the two elements
-
+<img src="./images/APIKey.png" />
 
 | name  | description  |                        
 |----|---|
