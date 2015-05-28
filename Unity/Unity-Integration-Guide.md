@@ -35,6 +35,6 @@ Then, where the your code handles the click operation add the following call to 
 Catalog.get_Instance.showCatalog();
 ```
 > **IMPORTANT NOTE:**
-> - the ability to show Playscape exchange catalog is supported on android only at time of writing, if used in iOS nothing will happen, the calls are NOOP.
+> - the ability to show Playscape Exchange catalog is supported on android only at time of writing, if used in iOS nothing will happen, the calls are NOOP.
 
 [Back to top](#top)
