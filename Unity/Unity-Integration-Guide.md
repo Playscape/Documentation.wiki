@@ -15,58 +15,26 @@
 
 <br></br>
 <a name="step1" />
-##Step 1, Adding the Publishing Kit to your Unity project
-In order to add the Publishing Kit to your game please follow the following steps:
-
-**1.** Unzip the SDK files to a temporary folder<br></br>
-**2.** Import _PlayscapePublishingKit-x.x.x.unitypackage_ as a Custom Package (or drag and drop it to your "Assets" folder under the "Project" Window)
-
-<img src="./unity/images/unity-android-import-package.png" />
-
-**3.** Import all the package's items by pressing "All" and then "Import". If you already have an AndroidManifest.xml file, uncheck it before pressing "Import". 
-<img src="./unity/images/unity-android-import-all.png" />
+##Step 1, Setup your project
+The plugin supports both Android and iOS. However, Playscape Exchange, is only supported for Android OS. Using Playscape Exchange functionality from iOS will have no affect. To setup your environment for Android please follow the [**Unity project setup guide**](Unity-Setup-Project)
 
 [Back to top](#top)
-
 
 <br></br>
 <a name="step2" />
-##Step 2, Import Google Play Services
-It is required to integrate the Google Play Services, this is due to the usage of some internal tools, which are bundled with Google Play Services. There is an official Unity plugin for that, grab it from: https://github.com/playgameservices/play-games-plugin-for-unity
+##Step 2, Integrate Playscape Exchange
+Now that your game builds and runs all is left is placing a button that activates the catalog of Playscape Exchange. We recommend adding the button in the main menu, where it gets enough exposure, but doesn't break the flow of the game.
 
-[Back to top](#top)
+At the top of your source file add the following
+```C#
+using Playscape.Catalog;
+```
 
-<br></br>
-<a name="step3" />
-##Step 3, Configure the plugin
-`TODO: add an explanation about adding the API key`
-
-The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com).<br></br>
-To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
-<br></br>
-<img src="./Images/APIKey.png" />
-<br></br>
-[Back to top](#top)
-
-<br></br>
-<a name="step4" />
-##Step 4, Adding Required Prefabs
-From the project's browser, drag and drop the PlayscapeManager prefab from the Plugins/Playscape/Resources directory into the Hierarchy of your first scene. 
-<img src="./Unity/AddPrefab.png" />
-This is the bootstrap GameObject of the kit, it will perform required initialization.
-<br></br>
-[Back to top](#top)
-
-<br></br>
-<a name="step5" />
-##Step 5, Integrate Playscape Exchange
-TODO: Write some text about tapping into the exchange network
-
-<a name="step6" />
-##Step 6, Building your game
-### Building for Android
-
-### Building for iOS
-
+Then, where the your code handles the click operation add the following call to display the catalog
+```cp#
+Catalog.get_Instance.showCatalog();
+```
+> **IMPORTANT NOTE:**
+> - the ability to show Playscape exchange catalog is supported on android only at time of writing, if used in iOS nothing will happen, the calls are NOOP.
 
 [Back to top](#top)

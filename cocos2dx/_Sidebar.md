@@ -1,5 +1,7 @@
-[**Cocos2dx HOME**](Cocos2dx-Integration-Guide)
+[**Home**](Home)
 
-[**Android Integration**](Cocos2dx-Android-Setup)
+[**Cocos2dx Main**](Cocos2dx-Integration-Guide)
 
-[**iOS Integration**](Cocos2dx-iOS-Setup)
+[**Cocos2dx Android Setup**](Cocos2dx-Android-Setup)
+
+[**Cocos2dx iOS Setup**](Cocos2dx-iOS-Setup)
