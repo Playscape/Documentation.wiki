@@ -60,6 +60,8 @@ You might have to change this path in case your project has directory structure 
 Copy the contents of PlayscapePubkitCocos2D-x/proj.ios/plists/debug.plist into your own plist. Insert the text just before the closing tag </dict>. You need to set the PlayscapeReporterId value (ask playscape team for this identifier). 
 The final release version should contain values from PlayscapePubkitCocos2D-x/proj.ios/plists/release.plist.
 
+[Back to top](#top)
+
 <a name="step2" />
 ##Step 2, Adding required callbacks
 The final steps is to Initialize publishing kit: call to PlayscapeX::onApplicationLaunched at startup using your AppDelegate::applicationDidFinishLaunching
@@ -87,3 +89,5 @@ bool AppDelegate::applicationDidFinishLaunching()
 	// ...
 }
 ```
+
+[Back to top](#top)
