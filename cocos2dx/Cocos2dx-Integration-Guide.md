@@ -26,11 +26,23 @@ The plugin supports both Android and iOS. However, Playscape Exchange, is only s
 * To setup your environment for Android please follow the [**Android Setup Guid**](Cocos2dx-Android-Setup)
 * To setup your environment for iOS please follow the [**iOS Setup Guid**](Cocos2dx-iOS-Setup)
 
+[Back to top](#top)
 
 <br></br>
 <a name="step2" />
 ##Step 2, Integrate Playscape Exchange
+Now that your game builds and runs all is left is placing a button that activates the catalog of Playscape Exchange. We recommend adding the button in the main menu, where it gets enough exposure, but doesn't break the flow of the game.
 
+At the top of your source file add the following
+```cpp
+#include "CatalogX.h"
 
+using namespace playscape::catalog;
+```
+
+Then, where the your code handles the click operation add the following call to display the catalog
+```cpp
+CatalogX::showCatalog();
+```
 
 [Back to top](#top)
