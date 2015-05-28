@@ -15,13 +15,10 @@ In this tutorial we'll be integrating setting up the plugin with your Unity proj
 ##Step 1, Adding the Publishing Kit to your Unity project
 In order to add the Publishing Kit to your game please follow the following steps:
 
-**1.** Unzip the SDK files to a temporary folder<br></br>
-**2.** Import _PlayscapePublishingKit-x.x.x.unitypackage_ as a Custom Package (or drag and drop it to your "Assets" folder under the "Project" Window)
+1. Unzip the SDK files to a temporary folder<br></br>
+1. Import _PlayscapePublishingKit-x.x.x.unitypackage_ as a Custom Package (or drag and drop it to your "Assets" folder under the "Project" Window)
+1. Import all the package's items by pressing "All" and then "Import". If you already have an AndroidManifest.xml file, uncheck it before pressing "Import". 
 
-<img src="./unity/images/unity-android-import-package.png" />
-
-**3.** Import all the package's items by pressing "All" and then "Import". If you already have an AndroidManifest.xml file, uncheck it before pressing "Import". 
-<img src="./unity/images/unity-android-import-all.png" />
 
 [Back to top](#top)
 
@@ -36,12 +33,18 @@ It is required to integrate the Google Play Services, this is due to the usage o
 <br></br>
 <a name="step3" />
 ##Step 3, Configure the plugin
-`TODO: add an explanation about adding the API key`
+1. In Unity editor, go to the menu Window > Playscape Publishing Kit Configuration…
+1. Configure the two elements
 
-The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com).<br></br>
-To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
+
+| name  | description  |                        
+|----|---|
+| API-Key | The API key identifies your title in Playscape's backend. You can retrieve the API Key from Playscape's dashboards. |
+| EnableAdsSystem| checkbox is used to activate the mediation system. Do not turn this off unless your 100% sure of what you're doing |
 <br></br>
-<img src="./Images/APIKey.png" />
+ The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com). To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
+<br></br>
+<img src="./Unity/images/setup_project.png" />
 <br></br>
 [Back to top](#top)
 
@@ -58,6 +61,12 @@ This is the bootstrap GameObject of the kit, it will perform required initializa
 <a name="step6" />
 ##Step 6, Building your game
 ### Building for Android
+1. In Unity Editor, go to the menu File >Build Settings… 
+1. Uncheck Google Android Project if it is checked
+1. If you are still in development of the game, check Development Build, otherwise, if releasing, leave it unchecked.
+1. Choose your location of the APK file
+
+<img src="./Unity/images/unity_build_screen.png>
 
 ### Building for iOS
 
