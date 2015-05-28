@@ -71,6 +71,6 @@ base.url=https://api.playscapecom/
 
 To build your project simply run the following line from the ./[[Your Project]]/proj.android/
 ```base
-ant build
+ant release
 ```
 [Back to top](#top)
