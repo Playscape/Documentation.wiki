@@ -35,7 +35,7 @@ It is required to integrate the Google Play Services, this is due to the usage o
 ##Step 3, Configure the plugin
 1. In Unity editor, go to the menu Window > Playscape Publishing Kit Configuration…
 1. Configure the two elements
-<img src="./Images/APIKey.png" />
+<img src="./Unity/images/setup_project.png" />
 
 | name  | description  |                        
 |----|---|
@@ -44,7 +44,7 @@ It is required to integrate the Google Play Services, this is due to the usage o
 <br></br>
  The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com). To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
 <br></br>
-<img src="./Unity/images/setup_project.png" />
+<img src="./Images/APIKey.png" />
 <br></br>
 [Back to top](#top)
 
