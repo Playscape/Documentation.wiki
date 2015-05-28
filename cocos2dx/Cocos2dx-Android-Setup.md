@@ -52,7 +52,7 @@ right click [[Your_Project]], go to Properties, choose Android from the left pan
 ```C#
 // The API key identifies your title in Playscape's backend. 
 // You can retrieve the API Key from Playscape's dashboards
-api.key=Y1ROp0kVhFF7h61Go3PzFQS3aEUGxFMt          
+api.key=Y1ROp0kVhFF7h61Go3PzFQS3aEUGxFMt          // NOTE: this is a place-holder
 // Should be false by default - unless you know what you're doing
 playscape.debug=false
 // Our api endpoint
