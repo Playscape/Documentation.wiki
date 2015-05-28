@@ -29,7 +29,7 @@ You must set the following environment variables
 right click [[Your_Project]], go to Properties, choose Android from the left pane and on the right, remove any broken references (the ones with red X). Click Add… and add PlayscapePublishingKitX, libcocos2dx and google-play-services_lib. <img src="./cocos2dx/images/android_eclipse_import_projects_2.png">
 
 <a name="step3" />
-##Step 2, Configure the project
+##Step 3, Configure the project
 
 1. Copy PlayscapePubkitCocos2D-X/proj.android/TemplateManifestTemplate.xml into [[Your_Project_Root]]/proj.android  and rename it to AndroidManifest.xml
 1. Edit the manifest you just copied and replace all instances of PACKAGE_NAME with the name of the package of the game, e.g in our case org.cocos2dx.simplegame.
