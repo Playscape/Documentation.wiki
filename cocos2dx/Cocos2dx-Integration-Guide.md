@@ -23,8 +23,8 @@ The plugin supports both Android and iOS. However, Playscape Exchange, is only s
 <img src="./cocos2dx/images/directory_structure.png">
 
 ### Setup for a specific OS
-* To setup your environment for Android please follow the [**Android Setup Guid**](Cocos2dx-Android-Setup)
-* To setup your environment for iOS please follow the [**iOS Setup Guid**](Cocos2dx-iOS-Setup)
+* To setup your environment for Android please follow the [**Android Setup Guide**](Cocos2dx-Android-Setup)
+* To setup your environment for iOS please follow the [**iOS Setup Guide**](Cocos2dx-iOS-Setup)
 
 [Back to top](#top)
 
