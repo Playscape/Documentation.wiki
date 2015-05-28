@@ -10,8 +10,26 @@
 
 > **NOTES:**
 > - Please note that you need an active account before you can integrate the Publishing Kit
-> - The Publishing Kit incorporates additional functionality other than Playscape Exchange. Those features are beyond the scope of this document
-> - If you have any questions, please contact us via [support@playscape.com](mailto:support@playscape.com)
+> - The plugin was tested against Cocos2D-X 2.2.3.
+> - In iOS, the static libraries of the plugin are linked against stdc++ STL.
+> - In Android the static libraries are linked against a shared version of gnustl to avoid overhead.
+> - If you have any questions, please contact us via [support@playscape.com](mailto:support@playscape.com). We chose those versions of STL due to Unity being linked against stdc++ in iOS, otherwise Unity's linkage will fail. 
+
+
+<br></br>
+<a name="step1" />
+##Step 1, Setup your environment
+The plugin supports both Android and iOS. However, Playscape Exchange, is only supported for Android OS. The figure below provides a visual view of the plugin's structure
+<img src="./images/directory_structure.png">
+
+* To setup your environment for Android please follow the [**Android Setup Guid**](Cocos2dx-Android-Setup)
+* To setup your environment for iOS please follow the [**iOS Setup Guid**](Cocos2dx-iOS-Setup)
+
+
+<br></br>
+<a name="step2" />
+##Step 2, Integrate Playscape Exchange
+
 
 
 [Back to top](#top)
