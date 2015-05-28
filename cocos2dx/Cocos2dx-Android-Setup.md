@@ -47,7 +47,7 @@ right click [[Your_Project]], go to Properties, choose Android from the left pan
   1. Edit the manifest you just copied and replace all instances of PACKAGE_NAME with the name of the package of the game, e.g in our case org.cocos2dx.simplegame.
 1. Configure the build
   1. Copy PlayscapePubkitCocos2D-X/build/custom_rules.xml to your project home. Merge the custom_rules.xml file with your own file.
-  1. Open your ant.properties file and add the following keys:
+  1. Open on ./[[Your_Project_Root]]/proj.android/ant.properties file and add the following keys:
 
 ```C#
 // The API key identifies your title in Playscape's backend. 
