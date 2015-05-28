@@ -64,6 +64,7 @@ The final release version should contain values from PlayscapePubkitCocos2D-x/pr
 ##Step 2, Adding required callbacks
 The final steps is to Initialize publishing kit: call to PlayscapeX::onApplicationLaunched at startup using your AppDelegate::applicationDidFinishLaunching
 
+```cpp
 // At AppDelegate.cpp
 
 #include "playscape/PlayscapeX.h"
@@ -85,4 +86,4 @@ bool AppDelegate::applicationDidFinishLaunching()
 
 	// ...
 }
-
+```
