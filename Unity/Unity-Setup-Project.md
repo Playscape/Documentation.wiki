@@ -66,7 +66,7 @@ This is the bootstrap GameObject of the kit, it will perform required initializa
 1. If you are still in development of the game, check Development Build, otherwise, if releasing, leave it unchecked.
 1. Choose your location of the APK file
 
-<img src="./Unity/images/unity_build_screen.png />
+<img src="./Unity/images/unity_build_screen.png" />
 
 ### Building for iOS
 
