@@ -68,6 +68,16 @@ This is the bootstrap GameObject of the kit, it will perform required initializa
 
 <img src="./Unity/images/unity_build_screen.png" />
 
+> **iOS specific Notes:**
+> - By default, manifests are merged automatically, your original manifest file will be renamed to  	AndroidManifest.xml.bak whereas the merged file will be named AndroidManifest.xml and be ready for use. Should the manifest merger fail due to a conflict or an error, you can do the procedure yourself 
+manually as follows:
+  1. Go to Assets/Plugins/Android/PlayscapeManifestFragments directory.
+  1. Open PlayscapeAndroidManifest.xml
+  1. Go over each tag EXCEPT <application> in <manifest> and copy to <manifest> in AndroidManifest.xml.
+  1. Go over each tag inside <application> and copy to <application> in AndroidManifest.xml.
+  1. Open AndroidManifest.xml and replace all instances of PACKAGE_NAME with the package name of your game, e.g com.mycompany.my_game
+
+
 ### Building for iOS
 1. In Unity Editor, go to the menu File >Build Settings… 
 1. Check Development Build
