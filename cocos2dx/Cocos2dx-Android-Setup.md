@@ -63,3 +63,14 @@ base.url=https://api.playscapecom/
 <br></br>
 <img src="./Images/APIKey.png" />
 <br></br>
+
+[Back to top](#top)
+
+<a name="step3" />
+##Step 4, Build your project
+
+To build your project simply run the following line from the ./[[Your Project]]/proj.android/
+```base
+ant build
+```
+[Back to top](#top)
