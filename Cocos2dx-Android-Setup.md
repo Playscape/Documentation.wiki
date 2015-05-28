@@ -21,8 +21,6 @@ You must set the following environment variables
   1. PlayscapePubkitCocos2D-x
   1. [[Your_Project_Root]]
   1. Copy Google play services from <android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/ or alternatively,
-1. Open Eclipse and choose File > Import from the Import dialog expand Android and choose Existing Android Code Into Workspace. Click Next.
-
-<img src="./cocos2dx/images/android_eclipse_preparing_workspace.png">
+1. Open Eclipse and choose File > Import from the Import dialog expand Android and choose Existing Android Code Into Workspace. Click Next. <img src="./cocos2dx/images/android_eclipse_preparing_workspace.png">
 1. In the Import Projects dialog, enter the path to the directory in which you put the project and click the Refresh button.
 <img src="./cocos2dx/images/android_eclipse_import_projects.png">
