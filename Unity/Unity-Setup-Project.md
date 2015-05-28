@@ -52,7 +52,7 @@ It is required to integrate the Google Play Services, this is due to the usage o
 <a name="step4" />
 ##Step 4, Adding Required Prefabs
 From the project's browser, drag and drop the PlayscapeManager prefab from the Plugins/Playscape/Resources directory into the Hierarchy of your first scene. 
-<img src="./Unity/AddPrefab.png" />
+<img src="./Unity/images/AddPrefab.png" />
 This is the bootstrap GameObject of the kit, it will perform required initialization.
 <br></br>
 [Back to top](#top)
