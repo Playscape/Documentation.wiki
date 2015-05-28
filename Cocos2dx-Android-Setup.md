@@ -23,4 +23,4 @@ You must set the following environment variables
   1. Copy Google play services from <android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/ or alternatively,
 1. Open Eclipse and choose File > Import from the Import dialog expand Android and choose Existing Android Code Into Workspace. Click Next.
 
-<img src="./cocos2d-x/images/android_eclipse_preparing_workspace.png">
+<img src="./cocos2dx/images/android_eclipse_preparing_workspace.png">
