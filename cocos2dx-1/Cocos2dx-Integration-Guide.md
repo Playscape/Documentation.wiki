@@ -1,0 +1,35 @@
+<a name="top" />
+
+**Latest version: 1.6.0**
+<br></br>
+## Intro
+|   |   |                        
+|---|---|
+| **This document describes the procedure of integrating Playscape Publishing Kit for Cocos2dsx into your game. After this simple process you will be able to enjoy Playscape  distribution and optimization services** |  [<img src="http://exchange.playscape.com/wp-content/uploads/2015/03/phones.png" width="2000px">](Cocos2dsx-documentation)
+
+
+> **NOTES:**
+> - Please note that you need an active account before you can integrate the Publishing Kit
+> - The plugin was tested against Cocos2D-X 2.2.3.
+> - In iOS, the static libraries of the plugin are linked against stdc++ STL.
+> - In Android the static libraries are linked against a shared version of gnustl to avoid overhead.
+> - If you have any questions, please contact us via [support@playscape.com](mailto:support@playscape.com). We chose those versions of STL due to Unity being linked against stdc++ in iOS, otherwise Unity's linkage will fail. 
+
+
+<br></br>
+<a name="step1" />
+##Step 1, Setup your environment
+The plugin supports both Android and iOS. However, Playscape Exchange, is only supported for Android OS. The figure below provides a visual view of the plugin's structure
+<img src="./Cocos2dx/images/directory_structure.png">
+
+* To setup your environment for Android please follow the [**Android Setup Guid**](Cocos2dx-Android-Setup)
+* To setup your environment for iOS please follow the [**iOS Setup Guid**](Cocos2dx-iOS-Setup)
+
+
+<br></br>
+<a name="step2" />
+##Step 2, Integrate Playscape Exchange
+
+
+
+[Back to top](#top)
