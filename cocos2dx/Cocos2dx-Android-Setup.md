@@ -12,6 +12,8 @@ You must set the following environment variables
 1. NDK_PATH path to NDK, we've tested with android-ndk-r9d which is the latest at the time of writing, please go to https://developer.android.com/tools/sdk/ndk/index.html to obtain it
 1. COCOS2DX_ROOT path to where your cocos2d-x directory resides.
 
+[Back to top](#top)
+
 <a name="step2" />
 ##Step 2, Preparing the workspace
 
@@ -28,6 +30,8 @@ You must set the following environment variables
 1. [[Your_Project]] must reference both PlayscapePublishingKitX and libcocos2dx –
 right click [[Your_Project]], go to Properties, choose Android from the left pane and on the right, remove any broken references (the ones with red X). Click Add… and add PlayscapePublishingKitX, libcocos2dx and google-play-services_lib. <img src="./cocos2dx/images/android_eclipse_import_projects_2.png">
 
+[Back to top](#top)
+
 <a name="step3" />
 ##Step 3, Configure the project
 
@@ -40,3 +44,5 @@ right click [[Your_Project]], go to Properties, choose Android from the left pan
   1.	Import the modules playscape_pubkit and playscape_pubkit_cocos2dx <img src="./cocos2dx/images/android_mk.png">
 1. Don't forget to edit SimpleGame/proj.android/build_native.sh and set COCOS2DX_ROOT env var to Cocos2D-x full path.
 1. The project is now integrated!
+
+[Back to top](#top)
