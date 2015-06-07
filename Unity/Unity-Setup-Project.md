@@ -15,8 +15,12 @@ In this tutorial we'll be setting up the plugin with your Unity project
 ##Step 1, Adding the Publishing Kit to your Unity project
 In order to add the Publishing Kit to your game please follow the following steps:
 
+1. If you are using a previous version of the PublishingKit please delete the following folders:
+ * /Assets/Plugins/Android/PlayscapeManifestFragments
+ * /Assets/Plugins/Android/PlayscapePublishingKit
+ * /Assets/Plugins/Playscape
 1. Unzip the SDK files to a temporary folder<br></br>
-1. Import _PlayscapePublishingKit-x.x.x.unitypackage_ as a Custom Package (or drag and drop it to your "Assets" folder under the "Project" Window)
+1. Import _PlayscapePublishingKit.unitypackage_ as a Custom Package (or drag and drop it to your "Assets" folder under the "Project" Window)
 1. Import all the package's items by pressing "All" and then "Import". If you already have an AndroidManifest.xml file under /Assets/Plugins/Android, uncheck it before pressing "Import". 
 
 
