@@ -10,3 +10,6 @@ This wiki is the main source of documentation for developers working with Playsc
 
 ## Version release notes:
 [Playscape Exchange - Publishing Kit - Release Notes](Playscape Exchange Release Notes)
+
+## Known Issues
+[List of known issues](known-issues-latest)
