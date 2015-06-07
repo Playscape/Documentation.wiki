@@ -26,7 +26,7 @@ In order to add the Publishing Kit to your game please follow the following step
 <br></br>
 <a name="step2" />
 ##Step 2, Import Google Play Services
-It is required to integrate the Google Play Services, this is due to the usage of some internal tools, which are bundled with Google Play Services. There is an official Unity plugin for that, grab it from: https://github.com/playgameservices/play-games-plugin-for-unity
+If you haven't done so before, it is required to integrate the Google Play Services, this is due to the usage of some internal tools, which are bundled with Google Play Services. There is an official Unity plugin for that, grab it from: https://github.com/playgameservices/play-games-plugin-for-unity
 
 [Back to top](#top)
 
