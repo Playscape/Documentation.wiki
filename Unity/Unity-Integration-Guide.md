@@ -16,6 +16,8 @@
 <br></br>
 <a name="step1" />
 ##Step 1, Setup your project
+The list of known issues is available [here](known-issues-latest). Please read it before you start.
+
 The plugin supports both Android and iOS. However, Playscape Exchange, is only supported for Android OS. Using Playscape Exchange functionality from iOS will have no affect. To setup your environment for Android please follow the [**Unity project setup guide**](Unity-Setup-Project)
 
 [Back to top](#top)
