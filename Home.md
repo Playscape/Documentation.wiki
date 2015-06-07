@@ -9,4 +9,4 @@ This wiki is the main source of documentation for developers working with Playsc
 | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/unity3d.jpg" width="240px" height="180px">](Unity-Integration-Guide) | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/cocos2dx.png" width="240px"  height="180px">](Cocos2dx-Integration-Guide)| [<img src="https://raw.githubusercontent.com/wiki/StartApp-SDK/Documentation/images/support-icon.png" width="117px" height="115px">](mailto:support@playscape.com) 
 
 ## Version release notes:
-[Playscape Exchange - Publishing Kit - Version 1.6](Playscape-Exchange---Publishing-Kit-1.6---Release-Notes)
+[Playscape Exchange - Publishing Kit - Version 1.6](Playscape Exchange Release Notes)
