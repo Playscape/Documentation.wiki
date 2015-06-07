@@ -1,8 +1,0 @@
-This version introduces the following features:<br></br>
-
-1. **Playscape Exchange catalog** is now shipped together with the Publishing Kit. This feature allows game developers to get free distribution by exchanging traffic with other developers in a way that is automatic and free.
-1. **Smoother integration process** - the entire configuration package is now downloaded automatically from our backend when the game is built. This reduces errors and speeds up integration, as the manual process of passing over all configuration details via email is now completely automated. 
-1. **Automated In-App-Purchase** - in previous versions of the Publishing Kit  developers were required to manually setup hooks reporting all IAP activities. In the new version this is done automagically.
-1. **Automated Facebook activation reporting** - Similarly to the automated IAP reporting, Facebook activation event is now reportied to Facebook SDK. If the Facebook SDK is not included in the project, the publishing kit desegregates gracefully.
-1. **A whole new Push Notifications system** - This version replaces the old push mechanism that was based on Pushwoosh. The Pushwoosh service was replaced with an proprietary solution that is more reliable, works better and provides better targeting capabilities.
-1. **Disable Ads** - developers can now completely disable ad display for specific users using one API call. This is extremely useful for selling products such as "disable ads", without having to handle all the different use-cases and flows manually. 
