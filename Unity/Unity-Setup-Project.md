@@ -1,6 +1,6 @@
 <a name="top" />
 
-**Latest version: 1.6.0**
+**Latest version: 1.10 **
 <br></br>
 ## Intro
 In this tutorial we'll be setting up the plugin with your Unity project
