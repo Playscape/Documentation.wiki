@@ -1,6 +1,6 @@
 <a name="top" />
 
-**Latest version: 1.6.0**
+**Latest version: 1.10.0**
 <br></br>
 **Supported Versions: Unity 4.3-4.6**
 <br></br>
