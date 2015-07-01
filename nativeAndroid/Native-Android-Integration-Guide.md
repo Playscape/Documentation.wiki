@@ -50,7 +50,6 @@ Now that your game builds and runs all is left is placing a button that activate
 At the top of your source file add the following
 ```java
 import com.playscape.exchange.ExchangeManager;
-import com.playscape.utils.MoDi;
 ```
 
 Then, where the your code handles the click operation add the following call to display the catalog
