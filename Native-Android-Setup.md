@@ -1,0 +1,65 @@
+This document will guide you through the process of configuring your Android project
+
+<a name="step1" />
+##Step 1, Preparing the workspace
+
+1. Copy the libproject directory to the same directory so that your project directory layout should look like this:
+  1. libproject
+  1. [[Your_Project_Root]]
+  1. Copy Google play services from <android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/ or alternatively,
+1. Open Eclipse and choose File > Import from the Import dialog expand Android and choose Existing Android Code Into Workspace. Click Next. 
+
+<img src="./cocos2dx/images/android_eclipse_preparing_workspace.png">
+
+1. In the Import Projects dialog, enter the path to the directory in which you put the project and click the Refresh button. 
+
+<img src="./cocos2dx/images/android_eclipse_import_projects.png">
+
+1. You will now see 3  projects, import both of them into the workspace by clicking Finish. 
+
+<img src="./cocos2dx/images/android_eclipse_import_projects_2.png">
+
+1. [[Your_Project]] must reference libproject –
+right click [[Your_Project]], go to Properties, choose Android from the left pane and on the right, remove any broken references (the ones with red X). Click Add… and add libproject and google-play-services_lib. 
+
+<img src="./cocos2dx/images/android_eclipse_import_projects_2.png">
+
+1. The project is now integrated!
+
+[Back to top](#top)
+
+<a name="step3" />
+##Step 3, Configure the project
+
+1. Configure the manifest
+  1. Copy libproject/proj.android/TemplateManifestTemplate.xml into [[Your_Project_Root]]/proj.android  and rename it to AndroidManifest.xml
+  1. Edit the manifest you just copied and replace all instances of PACKAGE_NAME with the name of the package of the game, e.g in our case com.playscape.publishingkit.
+1. Configure the build
+  1. Copy libproject/build/custom_rules.xml to your project home. Merge the custom_rules.xml file with your own file.
+  1. Open on ./[[Your_Project_Root]]/proj.android/ant.properties file and add the following keys:
+
+```C#
+// The API key identifies your title in Playscape's backend. 
+// You can retrieve the API Key from Playscape's dashboards
+playscape.api.key=<your API-Key>
+// Should be false by default - unless you know what you're doing
+playscape.debug=false
+// Our api endpoint
+base.url=https://api.playscapecom/
+```
+
+ The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com). To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
+<br></br>
+<img src="./Images/APIKey.png" />
+<br></br>
+
+[Back to top](#top)
+
+<a name="step3" />
+##Step 4, Build your project
+
+To build your project simply run the following line from the ./[[Your Project]]/proj.android/
+```base
+ant release
+```
+[Back to top](#top)
