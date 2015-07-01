@@ -17,12 +17,12 @@ This document will guide you through the process of configuring your Android pro
 
 1. You will now see 3  projects, import both of them into the workspace by clicking Finish. 
 
-<img src="./cocos2dx/images/android_eclipse_import_projects_2.png">
+<img src="./nativeAndroid/images/android_eclipse_import_projects_2.png">
 
 1. [[Your_Project]] must reference libproject –
 right click [[Your_Project]], go to Properties, choose Android from the left pane and on the right, remove any broken references (the ones with red X). Click Add… and add libproject and google-play-services_lib. 
 
-<img src="./nativeAndroid/images/android_eclipse_import_projects_2.png">
+<img src="./cocos2dx/images/android_eclipse_import_projects_2.png">
 
 1. The project is now integrated!
 
