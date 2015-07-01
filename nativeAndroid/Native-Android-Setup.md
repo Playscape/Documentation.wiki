@@ -19,7 +19,7 @@ This document will guide you through the process of configuring your Android pro
 
 <img src="./nativeAndroid/images/android_eclipse_import_projects_2.png">
 
-1. [[Your_Project]] must reference libproject –
+1. [[Your_Project]] must reference PlayscapePubkitAndroid/libproject –
 right click [[Your_Project]], go to Properties, choose Android from the left pane and on the right, remove any broken references (the ones with red X). Click Add… and add libproject and google-play-services_lib. 
 
 1. The project is now integrated!
@@ -30,11 +30,11 @@ right click [[Your_Project]], go to Properties, choose Android from the left pan
 ##Step 3, Configure the project
 
 1. Configure the manifest
-  1. Copy libproject/proj.android/TemplateManifestTemplate.xml into [[Your_Project_Root]]/proj.android  and rename it to AndroidManifest.xml
+  1. Copy PlayscapePubkitAndroid/ManifestTemplate/TemplateManifestTemplate.xml into [[Your_Project_Root]] and rename it to AndroidManifest.xml
   1. Edit the manifest you just copied and replace all instances of PACKAGE_NAME with the name of the package of the game, e.g in our case com.playscape.publishingkit.
 1. Configure the build
-  1. Copy libproject/build/custom_rules.xml to your project home. Merge the custom_rules.xml file with your own file.
-  1. Open on ./[[Your_Project_Root]]/proj.android/ant.properties file and add the following keys:
+  1. Copy PlayscapePubkitAndroid/build/custom_rules.xml to your project home. Merge the custom_rules.xml file with your own file.
+  1. Open on ./[[Your_Project_Root]]/ant.properties file and add the following keys:
 
 ```C#
 // The API key identifies your title in Playscape's backend. 
