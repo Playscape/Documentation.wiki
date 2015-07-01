@@ -9,11 +9,11 @@ This document will guide you through the process of configuring your Android pro
   1. Copy Google play services from <android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/ or alternatively,
 1. Open Eclipse and choose File > Import from the Import dialog expand Android and choose Existing Android Code Into Workspace. Click Next. 
 
-<img src="./cocos2dx/images/android_eclipse_preparing_workspace.png">
+<img src="./nativeAndroid/images/android_eclipse_preparing_workspace.png">
 
 1. In the Import Projects dialog, enter the path to the directory in which you put the project and click the Refresh button. 
 
-<img src="./cocos2dx/images/android_eclipse_import_projects.png">
+<img src="./nativeAndroid/images/android_eclipse_import_projects.png">
 
 1. You will now see 3  projects, import both of them into the workspace by clicking Finish. 
 
@@ -22,7 +22,7 @@ This document will guide you through the process of configuring your Android pro
 1. [[Your_Project]] must reference libproject –
 right click [[Your_Project]], go to Properties, choose Android from the left pane and on the right, remove any broken references (the ones with red X). Click Add… and add libproject and google-play-services_lib. 
 
-<img src="./cocos2dx/images/android_eclipse_import_projects_2.png">
+<img src="./nativeAndroid/images/android_eclipse_import_projects_2.png">
 
 1. The project is now integrated!
 
