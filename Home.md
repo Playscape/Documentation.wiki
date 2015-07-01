@@ -4,9 +4,12 @@ This wiki is the main source of documentation for developers working with Playsc
 
 ## Quick navigation
 
-| Unity| Cocos2d-x | Native Android | Support                       
-|---|---|---|---
-| [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/unity3d.jpg" width="220px" height="154px">](Unity-Integration-Guide) | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/cocos2dx.png" width="220px"  height="134px">](Cocos2dx-Integration-Guide) | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/android.png" width="140px" height="105px">](Native-Android-Integration-Guide) | [<img src="https://raw.githubusercontent.com/wiki/StartApp-SDK/Documentation/images/support-icon.png" width="117px" height="115px">](mailto:support@playscape.com) 
+
+Cocos2d-x | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/cocos2dx.png" width="220px"  height="134px">](Cocos2dx-Integration-Guide)
+--- | --- 
+Unity | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/unity3d.jpg" width="220px" height="154px">](Unity-Integration-Guide) 
+Native Android | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/android.png" width="160px" height="160px">](Native-Android-Integration-Guide)
+Support | [<img src="https://raw.githubusercontent.com/wiki/StartApp-SDK/Documentation/images/support-icon.png" width="117px" height="115px">](mailto:support@playscape.com)
 
 ## Version release notes:
 [Playscape Exchange - Publishing Kit - Release Notes](Playscape Exchange Release Notes)
