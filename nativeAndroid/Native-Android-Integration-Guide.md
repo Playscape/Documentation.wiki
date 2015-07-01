@@ -53,13 +53,6 @@ import com.playscape.exchange.ExchangeManager;
 import com.playscape.utils.MoDi;
 ```
 
-Then, in ``` onCreate ``` method add initialization
-```java
-ExchangeManager.getInstance().init(<Application>,
-                <context>,
-                MoDi.getInjector(<context>).getInstance(ScheduledExecutorService.class));
-```
-
 Then, where the your code handles the click operation add the following call to display the catalog
 ```java
 ExchangeManager.getInstance().showCatalog();
