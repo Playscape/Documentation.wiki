@@ -3,7 +3,7 @@ This document will guide you through the process of configuring your Android pro
 <a name="step1" />
 ##Step 1, Preparing the workspace
 
-1. Copy the libproject directory to the same directory so that your project directory layout should look like this:
+1. Copy the PlayscapePubkitAndroid/libproject directory to the same directory so that your project directory layout should look like this:
   1. libproject
   1. [[Your_Project_Root]]
   1. Copy Google play services from <android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/ or alternatively,
