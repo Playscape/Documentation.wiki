@@ -6,47 +6,49 @@ All methods related to reporting feature contains in com.playscape.api.report.Re
     import com.playscape.api.report.Report;
 ```
 
-* ### Wallet events ###
+* #### Wallet events ####
 
     Signature of method related to wallet operation
 ```java
     public void reportWalletOperation(int walletOperation, String dealType, String transactionId, double amount, String currency, String source, String flow, String item, int walletResult, String reason);
 ```
 
-In place where the your code handles the click operation add the following call to report wallet operation
+    In place where the your code handles the click operation add the following call to report wallet operation
 ```java
-     Report.reportWalletOperation(walletOperation, dealType, transactionID, amount, currency, source, flow, step, item, walletResult, reason);
+    Report.reportWalletOperation(walletOperation, dealType, transactionID, amount, currency, source, flow, step, item, walletResult, reason);
 ```
 
-Wallet Operation: 
-- Deposit = 0
-- Withdraw = 1
+  Wallet operations can be:
 
-Wallet result: 
-- Success = 0
-- Failed = 1
-- Cancel = 2
+    - 0 = Deposit
+    - 1 = Withdraw
 
-* ### Purchase Events ###
+  Wallet results can be: 
+
+    - 0 = Success
+    - 1 = Failed
+    - 2 = Cancel
+
+* #### Purchase Events ####
 
      Events will be automatically called not depends on developers implementation. 
 
-* ### Level progression ###
+* #### Level progression ####
     Signature of methods related to level progression
 ```java
-     public void reportLevelStarted(String level,
+    public void reportLevelStarted(String level,
         int additionalParamsCount,
         String[] additionalParamsKeys,
         double[] additionalParamsValues);
 ```
 ```java
-     public void reportLevelCompleted(String level,
+    public void reportLevelCompleted(String level,
         int additionalParamsCount,
         String[] additionalParamsKeys,
         double[] additionalParamsValues);
 ```
 ```java
-     public void reportLevelFailed(String level,
+    public void reportLevelFailed(String level,
         int additionalParamsCount,
         String[] additionalParamsKeys,
         double[] additionalParamsValues);
@@ -64,26 +66,26 @@ In place where the your code handles the click operation add the following call 
 ```
 
 
-* ### Custom flows ###
+* #### Custom flows ####
 
     Signature of methods related to reporting custom flows
     
 ```java
-     public void registerFlow(String type,
-        int stepNameToIdCount,
-        String[] stepNameToIdKeys,
-        int[] stepNameToIdValues);
+    public void registerFlow(String type,
+       int stepNameToIdCount,
+       String[] stepNameToIdKeys,
+       int[] stepNameToIdValues);
 ```
 ```java
-     public void startNewFlow(String type);
+    public void startNewFlow(String type);
 ```
 ```java
-     public void reportFlowStep(String flowId,
-        String stepName,
-        String stepStatus,
-        int detailsCount,
-        String[] detailsKeys,
-        double[] detailsValues);
+    public void reportFlowStep(String flowId,
+       String stepName,
+       String stepStatus,
+       int detailsCount,
+       String[] detailsKeys,
+       double[] detailsValues);
 ```
 
 In place where the your code handles the registering new flow operation add the following call
@@ -92,35 +94,35 @@ In place where the your code handles the registering new flow operation add the 
 ```
 Then, where your code handles stating of new registered flow add the following call
 ```java
-     Report.startNewFlow(type);
+    Report.startNewFlow(type);
 ```
 Then, where your code handles the reporting flow step operation add the following
 ```java
     Report.reportFlowStep(flowId, stepName, stepStatus, detailsCount, detailsKeys, detailsValues);
 ```
 
-* ### GMAUX ###
+* #### GMAUX ####
 
     Signature of methods related to GMAUX variables
 ```java
-     public void setCustomVariable(String key, String value);
+    public void setCustomVariable(String key, String value);
 ```
 ```java
-     public String getCustomVariable(String key);
+    public String getCustomVariable(String key);
 ```
 
 In place where your code needs to add new custom variable to GMAUX add the following call
 
 ```java
-     Report.setCustomVariable(key, value);
+    Report.setCustomVariable(key, value);
 ```
 
 Then, where your code needs get stored GMAUX variable add the following
 ```java
-     Report.getCustomVariable(key);
+    Report.getCustomVariable(key);
 ```
 
-* ### Custom analytics ###
+* #### Custom analytics ####
 
     Signature of method related to reporting custom events
 
@@ -135,7 +137,7 @@ In place where your code handles reporting custom event operation add the follow
 
 1. ### Playscape Exchange Catalog ###
 
-For showing Playscape Exchange Catalog just add to top of your class:
+    For showing Playscape Exchange Catalog just add to top of your class:
 ```java
     import com.playscape.exchange.ExchangeManager;
 ```
@@ -147,9 +149,9 @@ Then, where the your code handles the click operation add the following call to 
 
 1. ### Ad mediation ###
 
-For usage ads related methods at the top of your class file write: (depends on which ad type present in your app)
+    For usage ads related methods at the top of your class file write: (depends on which ad type present in your app)
 ```java
-import com.playscape.api.ads.AdsDisplayingManager;
+    import com.playscape.api.ads.AdsDisplayingManager;
 ```
 ```java
     import com.playscape.api.ads.BannerAd;
@@ -164,32 +166,31 @@ import com.playscape.api.ads.AdsDisplayingManager;
 
 * ### show ads of different types ###
 
-
-All these classes were designed according to singleton pattern.
+    All these classes were designed according to singleton pattern.
 
 IntersitialAd and VideoAd classes have listeners which will be called during intersitial and video ads lifecycle
 ```java
-        public class IntersitialAd {
-            public static void displayInterstitialAd(int kind, String placement);
-            public void setAdListener(InterstitialAdEventListener eventListener);
-        }
+    public class IntersitialAd {
+        public static void displayInterstitialAd(int kind, String placement);
+        public void setAdListener(InterstitialAdEventListener eventListener);
+    }
 ```
 
 ```java
-       public class VideoAd {
-           public static void displayVideoAd(int kind, String placement);
-           public void setAdListener(VideoAdEventListener eventListener);
-       }
+    public class VideoAd {
+       public static void displayVideoAd(int kind, String placement);
+       public void setAdListener(VideoAdEventListener eventListener);
+    }
 ```
 
 ```java
-        public class BannerAd {
-            public static void displayBannerAd(int alignment, String placement);
-        
-            public static void hideBannerAd();
+    public class BannerAd {
+       public static void displayBannerAd(int alignment, String placement);
+       
+       public static void hideBannerAd();
             
-            public static boolean isBannerShown();
-        }
+       public static boolean isBannerShown();
+    }
 ```
 
 In place where your code needs to show ad add appropriate call
@@ -206,17 +207,17 @@ In place where your code needs to show ad add appropriate call
 
 * ### enable/disable ads displaying ###
 
-For use enable/disable ads methods at the top of your source code file add following
+    For use enable/disable ads methods at the top of your source code file add following
 
 ```java
-import com.playscape.api.ads.AdsDisplayingManager;
+    import com.playscape.api.ads.AdsDisplayingManager;
 ```
 
 Signature of methods disable ads
 ```java
-        public static void enableAds();
+    public static void enableAds();
 
-        public static void disableAds();
+    public static void disableAds();
 
 ```
 
