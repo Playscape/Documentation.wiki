@@ -13,7 +13,8 @@ All methods related to reporting feature contains in com.playscape.api.report.Re
     public void reportWalletOperation(int walletOperation, String dealType, String transactionId, double amount, String currency, String source, String flow, String item, int walletResult, String reason);
 ```
 
-    In place where the your code handles the click operation add the following call to report wallet operation
+  In place where the your code handles the click operation add the following call to report wallet operation
+
 ```java
     Report.reportWalletOperation(walletOperation, dealType, transactionID, amount, currency, source, flow, step, item, walletResult, reason);
 ```
