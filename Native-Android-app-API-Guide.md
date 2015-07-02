@@ -133,7 +133,6 @@ In place where your code handles reporting custom event operation add the follow
     Report.reportEvent(customEvent);
 ```
 
-
 1. ### Playscape Exchange Catalog ###
 
 For showing Playscape Exchange Catalog just add to top of your class:
@@ -162,7 +161,9 @@ import com.playscape.api.ads.AdsDisplayingManager;
     import com.playscape.api.ads.VideoAd;
 ```
 
+
 * ### show ads of different types ###
+
 
 All these classes were designed according to singleton pattern.
 
@@ -202,6 +203,7 @@ In place where your code needs to show ad add appropriate call
     BannerAd.getInstnace().displayBannerAd(alignment, placement);
     BannerAd.getInstnace().hideBannerAd();
 ```
+
 * ### enable/disable ads displaying ###
 
 For use enable/disable ads methods at the top of your source code file add following
