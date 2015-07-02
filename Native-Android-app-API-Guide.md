@@ -1,0 +1,227 @@
+
+### 1. Reporting ###
+
+All methods related to reporting feature contains in com.playscape.api.report.Report class. So firstly, at the top of your class file write:
+```java
+    import com.playscape.api.report.Report;
+```
+
+* ### Wallet events ###
+
+    Signature of method related to wallet operation
+```java
+    public void reportWalletOperation(int walletOperation, String dealType, String transactionId, double amount, String currency, String source, String flow, String item, int walletResult, String reason);
+```
+
+In place where the your code handles the click operation add the following call to report wallet operation
+```java
+     Report.reportWalletOperation(walletOperation, dealType, transactionID, amount, currency, source, flow, step, item, walletResult, reason);
+```
+
+Wallet Operation: 
+- Deposit = 0
+- Withdraw = 1
+
+Wallet result: 
+- Success = 0
+- Failed = 1
+- Cancel = 2
+
+* ### Purchase Events ###
+
+     Events will be automatically called not depends on developers implementation. 
+
+* ### Level progression ###
+    Signature of methods related to level progression
+```java
+     public void reportLevelStarted(String level,
+        int additionalParamsCount,
+        String[] additionalParamsKeys,
+        double[] additionalParamsValues);
+```
+```java
+     public void reportLevelCompleted(String level,
+        int additionalParamsCount,
+        String[] additionalParamsKeys,
+        double[] additionalParamsValues);
+```
+```java
+     public void reportLevelFailed(String level,
+        int additionalParamsCount,
+        String[] additionalParamsKeys,
+        double[] additionalParamsValues);
+```
+
+In place where the your code handles the click operation add the following call to report level progression
+```java
+    Report.reportLevelStarted(level, size, keysArray, valuesArray);
+```
+```java
+    Report.reportLevelCompleted(level, size, keysArray, valuesArray);
+```
+```java
+    Report.reportLevelFailed(level, size, keysArray, valuesArray);
+```
+
+
+* ### Custom flows ###
+
+    Signature of methods related to reporting custom flows
+    
+```java
+     public void registerFlow(String type,
+        int stepNameToIdCount,
+        String[] stepNameToIdKeys,
+        int[] stepNameToIdValues);
+```
+```java
+     public void startNewFlow(String type);
+```
+```java
+     public void reportFlowStep(String flowId,
+        String stepName,
+        String stepStatus,
+        int detailsCount,
+        String[] detailsKeys,
+        double[] detailsValues);
+```
+
+In place where the your code handles the registering new flow operation add the following call
+```java
+    Report.registerFlow(type, stepNameToIdCount, stepNameToIdKeys, stepNameToIdValues);
+```
+Then, where your code handles stating of new registered flow add the following call
+```java
+     Report.startNewFlow(type);
+```
+Then, where your code handles the reporting flow step operation add the following
+```java
+    Report.reportFlowStep(flowId, stepName, stepStatus, detailsCount, detailsKeys, detailsValues);
+```
+
+* ### GMAUX ###
+
+    Signature of methods related to GMAUX variables
+```java
+     public void setCustomVariable(String key, String value);
+```
+```java
+     public String getCustomVariable(String key);
+```
+
+In place where your code needs to add new custom variable to GMAUX add the following call
+
+```java
+     Report.setCustomVariable(key, value);
+```
+
+Then, where your code needs get stored GMAUX variable add the following
+```java
+     Report.getCustomVariable(key);
+```
+
+* ### Custom analytics ###
+
+    Signature of method related to reporting custom events
+
+```java
+    public void ReportEvent(string customEvent);
+```
+
+In place where your code handles reporting custom event operation add the following call
+```java
+    Report.reportEvent(customEvent);
+```
+
+
+1. ### Playscape Exchange Catalog ###
+
+For showing Playscape Exchange Catalog just add to top of your class:
+```java
+    import com.playscape.exchange.ExchangeManager;
+```
+
+Then, where the your code handles the click operation add the following call to display the catalog
+```java
+    ExchangeManager.getInstance().showCatalog();
+```
+
+1. ### Ad mediation ###
+
+For usage ads related methods at the top of your class file write: (depends on which ad type present in your app)
+```java
+import com.playscape.api.ads.AdsDisplayingManager;
+```
+```java
+    import com.playscape.api.ads.BannerAd;
+```
+```java
+    import com.playscape.api.ads.IntersitialAd;
+```
+```java
+    import com.playscape.api.ads.VideoAd;
+```
+
+* ### show ads of different types ###
+
+All these classes were designed according to singleton pattern.
+
+IntersitialAd and VideoAd classes have listeners which will be called during intersitial and video ads lifecycle
+```java
+        public class IntersitialAd {
+            public static void displayInterstitialAd(int kind, String placement);
+            public void setAdListener(InterstitialAdEventListener eventListener);
+        }
+```
+
+```java
+       public class VideoAd {
+           public static void displayVideoAd(int kind, String placement);
+           public void setAdListener(VideoAdEventListener eventListener);
+       }
+```
+
+```java
+        public class BannerAd {
+            public static void displayBannerAd(int alignment, String placement);
+        
+            public static void hideBannerAd();
+            
+            public static boolean isBannerShown();
+        }
+```
+
+In place where your code needs to show ad add appropriate call
+```java
+    IntersitialAd.getInstnace().displayInterstitialAd(alignment, placement);
+```
+```java
+    VideoAd.getInstnace().displayVideoAd(kind, placement);
+```
+```java
+    BannerAd.getInstnace().displayBannerAd(alignment, placement);
+    BannerAd.getInstnace().hideBannerAd();
+```
+* ### enable/disable ads displaying ###
+
+For use enable/disable ads methods at the top of your source code file add following
+
+```java
+import com.playscape.api.ads.AdsDisplayingManager;
+```
+
+Signature of methods disable ads
+```java
+        public static void enableAds();
+
+        public static void disableAds();
+
+```
+
+Then, where your code handles disabling/enabling operation add following 
+```java
+    AdsDisplayingManager.enableAds();
+```
+```java
+    AdsDisplayingManager.disableAds();
+```
