@@ -164,6 +164,22 @@ Then, where the your code handles the click operation add the following call to 
     import com.playscape.api.ads.VideoAd;
 ```
 
+For showing ads requires such parameters as:
+  - alignment - How to position the ad.
+  - placement - Extra text added with the analytic report of each event related to this ad, can be null.
+  - kind - Kind of video ad to display.
+
+Possible values for 'alignment':
+  - 0 = topMiddle
+  - 1 = topLeft
+  - 2 = topRight
+  - 3 = bottomMiddle
+  - 4 = bottomLeft
+  - 5 = bottomRight
+
+Possible values for 'kind':
+ - 0 = NonIncentivised - Video which if player watches until the end shouldn't grant any prizes.
+ - 1 = Incentivised - Video which if player watches until the end should grant a prize.
 
 * ### show ads of different types ###
 
