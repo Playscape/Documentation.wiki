@@ -44,6 +44,9 @@ playscape.api.key=<your API-Key>
 playscape.debug=false
 // Our api endpoint
 playscape.base.url=https://playscape-backend-prod.appspot.com
+//The purpose of the following key is to enable/disable playscape publishing kit ad system
+//Please leave it false only if you know for sure you dont use the ad system. otherwise, set it to true
+playscape.ads.enabled=false
 ```
 
  The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com). To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
