@@ -1,6 +1,6 @@
 <a name="top" />
 
-**Latest version: 1.x.x**
+**Latest version: 1.11**
 <br></br>
 ## Intro
 |   |   |                        
