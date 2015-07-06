@@ -43,7 +43,7 @@ playscape.api.key=<your API-Key>
 // Should be false by default - unless you know what you're doing
 playscape.debug=false
 // Our api endpoint
-base.url=https://api.playscapecom/
+playscape.base.url=https://playscape-backend-prod.appspot.com
 ```
 
  The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com). To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
