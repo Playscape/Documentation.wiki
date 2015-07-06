@@ -46,6 +46,7 @@ playscape.debug=false
 playscape.base.url=https://playscape-backend-prod.appspot.com
 //The purpose of the following key is to enable/disable Playscape Publishing Kit Ad system.
 //Please set it to false only if you know for sure you don't use the ad system. otherwise, set it to true
+//By setting it to false the kit will be integrated without ad networks libraries. This will reduce the size of the integrated kit.
 playscape.ads.enabled=false
 ```
 
