@@ -44,8 +44,8 @@ playscape.api.key=<your API-Key>
 playscape.debug=false
 // Our api endpoint
 playscape.base.url=https://playscape-backend-prod.appspot.com
-//The purpose of the following key is to enable/disable playscape publishing kit ad system
-//Please leave it false only if you know for sure you dont use the ad system. otherwise, set it to true
+//The purpose of the following key is to enable/disable Playscape Publishing Kit Ad system.
+//Please set it to false only if you know for sure you don't use the ad system. otherwise, set it to true
 playscape.ads.enabled=false
 ```
 
