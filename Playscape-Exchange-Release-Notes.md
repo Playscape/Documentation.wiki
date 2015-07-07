@@ -1,11 +1,11 @@
 This version introduces the following features:<br></br>
 
 ##1.11 (07/07/2015)
-* Support for Unity 5 - This version fixes issues that were found when integrating the publishing with Unity 5.
-* Support for Native Android - We added support for integration of the publishing kit using Native Android. Up until now the publishing kit support only cocos2dx and unity.
-* Vungle SDK is now updated to Vungle 3.3.0 – Previous Vungle SDK version was identified by Google as contains a security vulnerability that expose users to risk and may be considered dangerous products in violation of the Content Policy and section 4.4 of the Developer Distribution Agreement. This version contains Vungle 3.3.0 SDK version with a fix to the security issue.
-* Reduced SDK Size - A few improvments were done in the SDK to reduce its size.
-* Added capability to disable ads display in order to reduce publising kit size further - This was done in order to reduce further the SDK size. This is relevant only for developers that do not utilize playscape publishing kit ad system.
+* **Support for Unity 5** - This version fixes issues that were found when integrating the publishing with Unity 5.
+* **Support for Native Android** - We added support for integration of the publishing kit using Native Android. Up until now the publishing kit support only cocos2dx and unity.
+* **Vungle SDK is now updated to Vungle 3.3.0** – Previous Vungle SDK version was identified by Google as contains a security vulnerability that expose users to risk and may be considered dangerous products in violation of the Content Policy and section 4.4 of the Developer Distribution Agreement. This version contains Vungle 3.3.0 SDK version with a fix to the security issue.
+* **Reduced SDK Size** - A few improvements were done in the SDK to reduce its size.
+* **Added capability to disable ads display in order to reduce publishing kit size further** - This was done in order to reduce further the SDK size. This is relevant only for developers that do not utilize Playscape Publishing kit ad system.
 
 ##1.6.2 (07/06/2015)
 * **Playscape Exchange catalog** is now shipped together with the Publishing Kit. This feature allows game developers to get free distribution by exchanging traffic with other developers in a way that is automatic and free.
