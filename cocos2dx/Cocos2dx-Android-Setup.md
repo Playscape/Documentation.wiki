@@ -52,11 +52,15 @@ right click [[Your_Project]], go to Properties, choose Android from the left pan
 ```C#
 // The API key identifies your title in Playscape's backend. 
 // You can retrieve the API Key from Playscape's dashboards
-api.key=<your API-Key>
+playscape.api.key=<your API-Key>
 // Should be false by default - unless you know what you're doing
 playscape.debug=false
 // Our api endpoint
-base.url=https://api.playscapecom/
+playscape.base.url=https://playscape-backend-prod.appspot.com
+//The purpose of the following key is to enable/disable Playscape Publishing Kit Ad system.
+//Please set it to false only if you know for sure you don't use the ad system. otherwise, set it to true
+//By setting it to false the kit will be integrated without ad networks libraries. This will reduce the size of the integrated kit.
+playscape.ads.enabled=false
 ```
 
  The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com). To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
