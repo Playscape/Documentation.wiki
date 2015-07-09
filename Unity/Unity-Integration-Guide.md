@@ -105,7 +105,7 @@ public void ReportWalletOperation(WalletOperation operation, string dealType, st
 
 [Back to top](#top)
 
-### Custom Flows - OPTIONAL, Advanced
+### Custom Flows - Optional, Advanced
 
 The Report class support the reporting of custom flows, by which you can describe anything that goes on in your game. There are several methods that we should use when integrating flows:
 ```C#
@@ -175,7 +175,7 @@ That's it... after flows are integrated and reported you can view the funnel on 
 
 [Back to top](#top)
 
-### Custom Variables - OPTIONAL, Advanced
+### Custom Variables - Optional, Advanced
 Custom variables are special key-value pairs which once set, are reported with every subsequent report call. They are used by the system to find correlations between wanted actions and certain segments. There are many variables reported automatically, but this call allows you to extend the default ones with your own.
 
 > NOTE - this is an advanced method and should be used when instructed to do so by Playscape Publishing team
@@ -205,7 +205,7 @@ Report.Instance.CustomVariables["Souls"] = null;
 ```
 [Back to top](#top)
 
-### Custom Events - OPTIONAL, Advanced
+### Custom Events - Optional, Advanced
 
 Sometimes you need to report a simple non-flow status report upon a certain event. Report has the ReportEvent method for that purpose which accepts free text:
 
