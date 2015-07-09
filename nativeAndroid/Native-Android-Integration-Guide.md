@@ -20,12 +20,12 @@ The plugin supports Android only. The figure below provides a visual view of the
 
 ``` txt
 PlayscapePubKitAndroid
-  |-- docs                  // (contains all documentation files)
+  |-- docs                  // contains all documentation files
   |-- build
-  |   |--' custom_rules.xml // (should be copied in project root)
+  |   |--' custom_rules.xml // Our custom build step - should be copied in project root
   |   |--' tools            
   |-- ManifestTemplate  
-  |   |--' TemplateAndroidManifest.xml // (should be merged with developer's AndroidManifest.xml file)
+  |   |--' TemplateAndroidManifest.xml // A basic manifest to use - should be merged with developer's AndroidManifest.xml file)
   |-- libproject            // contains the android ant library 
   |   |-- src               
   |   |-- libs              
