@@ -47,7 +47,9 @@ Catalog.get_Instance.showCatalog();
 <a name="step3" />
 ##Step 3, Integrate Analytics - Optional
 
-Adding analytics helps you gain business insights about your game. The full guide is available [here](Unity-Analytics)
+Adding analytics helps you gain business insights about your game. The full guide is available here:
+
+* [Anatlytics Guide - Unity](Unity-Analytics)
 
 [Back to top](#top)
 
@@ -56,9 +58,12 @@ Adding analytics helps you gain business insights about your game. The full guid
 ##Step 4, Integrate Ads - Optional
 
 If your game monetizes users using advertisements you should consider using the ad management component shipped with the SDK. There are two major advatages for using this component:
+
 1. Revenue optimization - our ad subsytem uses multiple ad providers and selects the most profitable one per ad display
 1. Business insights - Since this layer is integrated with additional analytic reports, using this system will provide you with ad specific business insights
 
-The full guide is available here [here](Unity-Unity-Ads)
+The full guide is available here:
+
+* [Ad Management - Unity](Unity-Unity-Ads)
 
 [Back to top](#top)
