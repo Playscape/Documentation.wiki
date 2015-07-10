@@ -64,6 +64,6 @@ If your game monetizes users using advertisements you should consider using the 
 
 The full guide is available here:
 
-* [Ad Management - Unity](Unity-Unity-Ads)
+* [Ad Management - Unity](Unity-Ads)
 
 [Back to top](#top)
