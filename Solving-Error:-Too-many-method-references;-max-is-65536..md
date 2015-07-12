@@ -19,8 +19,7 @@ In order to solve this we recommend stripping down google play services JAR that
 1. Run the script strip.sh. Verify that a new JAR was created in the same folder with the word STRIPPED as a suffix.
 1. Replace Google play services JAR in your application folder with the stripped version ([Main App folder]\Assets\Plugins\Android\google-play-services_lib\libs).
 1. Build your game.
-1. In case there are failure, look at the errors and mark the necessary libraries as true in strip.conf. Re-create the stripped Google play services JAR, replace it in your application and build the game again. Repeat this step until there are no errors.
-
+1. Notice that in some frameworks errors might occur in run-time due to missing methods. When this happens, look at the errors to find the missing dependencies, and include them back by marking the necessary libraries as true in strip.conf. Re-create the stripped Google play services JAR, replace it in your application and build the game again. Repeat the last step until there are your game runs successfully.
 
 
 
