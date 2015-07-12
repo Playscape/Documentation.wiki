@@ -17,7 +17,9 @@ In order to solve this we recommend stripping down google play services JAR that
     5. location
 1. In case you are already aware you require other libraries from Google play services JAR mark them as true in strip.conf.
 1. Run the script strip.sh. Verify that a new JAR was created in the same folder with the word STRIPPED as a suffix.
-1. Replace Google play services JAR in your application folder with the stripped version ([Main App folder]\Assets\Plugins\Android\google-play-services_lib\libs).
+1. Replace Google play services JAR in your application folder with the stripped version.
+ 1. In Unity it is located under [Main App folder]\Assets\Plugins\Android\google-play-services_lib\libs)
+ 1. In other frameworks, you will need to locate it manually.
 1. Build your game.
 1. Notice that in some frameworks errors might occur in run-time due to missing methods. When this happens, look at the errors to find the missing dependencies, and include them back by marking the necessary libraries as true in strip.conf. Re-create the stripped Google play services JAR, replace it in your application and build the game again. Repeat the last step until there are your game runs successfully.
 
