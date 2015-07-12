@@ -1,5 +1,7 @@
 This article contains the list of issues you should be aware of When using the Publishing Kit. You can expect them to be fixed in an upcoming hot-fix or in the next major version.
 
+#Known Issues - General
+* Too many method references
 #Known Issues - Version 1.11 
 * There are issues when building the SDK on unity for iOS. We are working on releasing a new SDK version that fixes the issues.
 
