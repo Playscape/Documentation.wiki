@@ -1,7 +1,7 @@
 This article contains the list of issues you should be aware of When using the Publishing Kit. You can expect them to be fixed in an upcoming hot-fix or in the next major version.
 
 #Known Issues - General
-* [Too many method references (64K)](Solving-Error:-Too-many-method-references;-max-is-65536) - In some cases the, and depending on the code of the game, the Android limitation of 64K per DEX file can be exceeded. A workaround is suggested [here](Solving-Error:-Too-many-method-references;-max-is-65536)
+* [Too many method references (64K)](Solving-Error---Too-many-method-references---max-is-65536) - In some cases the, and depending on the code of the game, the Android limitation of 64K per DEX file can be exceeded. A workaround is suggested [here](Solving-Error---Too-many-method-references---max-is-65536)
 
 #Known Issues - Version 1.11 
 * There are issues when building the SDK on unity for iOS. We are working on releasing a new SDK version that fixes the issues.
