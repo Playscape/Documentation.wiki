@@ -9,7 +9,7 @@ Playscape Publishing uses a truly data driven approach for publishing. Every tit
 
 If you are a member of Playscape Publishing your title was already reviewed, right? Great, so we can move quickly to the next step.
 
-## Predictive launch
+## Predictive Launch
 We believe that the best way to improve the KPIs of your title is using real data from real users. Predictive Launch is a soft-launch process during which we distribute your title to its real target audience, learn from their experience, and predict in a way that is highly accurate the potential commercial of your game. When the launch is over, you will receive a report consisting of:
 
 1. Projected Lift-Time-Value (LTV) - the project average revenues per users
