@@ -22,8 +22,8 @@ We believe that the best way to improve the KPIs of your title is using real dat
 
 Before you begin with the technical integration we suggest that we take the time to read the following guides:
 
-* [Designing ad-based monetization strategy](publishing-ad-guide)
-* [Effective rate-us dialog implementation](publishing-rate-us-guide)
+* [Designing ad-based monetization strategy](publishing-ad-guide) - the type of ad formats you should implement in your title, and design patterns we found to be effective
+* [Effective rate-us dialog implementation](publishing-rate-us-guide) - improving your games rating using an effective "rate-us" implementation
 * [Analytics](publishing-analytics) - what do we track, and what analytic hooks should you implement?
 
 ### Publishing Kit integration
