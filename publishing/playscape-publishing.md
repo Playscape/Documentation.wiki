@@ -24,7 +24,7 @@ Before you begin with the technical integration we suggest that we take the time
 
 * [Designing ad-based monetization strategy](publishing-ad-guide) - the type of ad formats you should implement in your title, and design patterns we found to be effective
 * [Effective rate-us dialog implementation](publishing-rate-us-guide) - improving your games rating using an effective "rate-us" implementation
-* [Analytics](publishing-analytics) - what do we track, and what analytic hooks should you implement?
+* [Analytics](publishing-analytics) - The basis for our Predictive Launch is our analytic platform. Read about it here
 
 ### Publishing Kit integration
 
