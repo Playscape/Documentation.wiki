@@ -122,6 +122,31 @@ In place where your code handles reporting custom event operation add the follow
     Report.reportEvent(customEvent);
 ```
 
+* #### Rate Us ####
+
+    Signature of method related to reporting 'Rate Us'
+
+```java
+    public void reportRatingDialogShow();
+```
+```java
+    public void reportRatingDialogYes();
+```
+```java
+    public void reportRatingDialogNo();
+```
+
+In place where your code handles reporting 'Rate Us' event operation add the following call
+```java
+    Report.reportRatingDialogShow();
+```
+```java
+    Report.reportRatingDialogYes();
+```
+```java
+    Report.reportRatingDialogNo();
+```
+
 1. ### Playscape Exchange Catalog ###
 
     For showing Playscape Exchange Catalog just add to top of your class:
