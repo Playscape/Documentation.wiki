@@ -1,6 +1,6 @@
 What's your poison?
 
-**Cocos2d-x** | [<img src="./Images/cocos2dx.png" width="220px"  height="134px">](Cocos2dx-Integration-Guide)
+**Cocos2d-x** | [<img src="./Images/cocos2dx.png" width="220px"  height="220px">](Cocos2dx-Integration-Guide)
 --- | --- 
 **Unity** | [<img src="./Images/unity3d.jpg" width="220px" height="154px">](Unity-Integration-Guide) 
 **Native Android** | [<img src="./Images/android.png" width="150px" height="150px">](Native-Android-Integration-Guide)
