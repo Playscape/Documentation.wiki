@@ -4,7 +4,7 @@ What's your poison?
 --- | --- 
 **Unity** | [<img src="./Images/unity3d.jpg" width="220px" height="154px">](Unity-Integration-Guide) 
 **Native Android** | [<img src="./Images/android.png" width="150px" height="150px">](Native-Android-Integration-Guide)
-**Support** | [<img src="https://raw.githubusercontent.com/wiki/StartApp-SDK/Documentation/images/support-icon.png" width="117px" height="115px">](mailto:support@playscape.com)
+**Support** | [<img src="./Images/support.jpg" width="117px" height="115px">](mailto:support@playscape.com)
 
 ## Version release notes:
 [Publishing Kit - Release Notes](Playscape Exchange Release Notes)
