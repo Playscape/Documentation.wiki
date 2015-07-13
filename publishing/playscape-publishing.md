@@ -11,6 +11,7 @@ If you are a member of Playscape Publishing your title was already reviewed, rig
 
 ## Predictive launch
 We believe that the best way to improve the KPIs of your title is using real data from real users. Predictive Launch is a soft-launch process during which we distribute your title to its real target audience, learn from their experience, and predict in a way that is highly accurate the potential commercial of your game. When the launch is over, you will receive a report consisting of:
+
 1. Projected Lift-Time-Value (LTV) - the project average revenues per users
 1. Projected CPI - the cost required to get a single user download your game
 1. Usage Analysis - what makes your users leave? what makes them stay? and how can we improve it?
@@ -20,12 +21,14 @@ We believe that the best way to improve the KPIs of your title is using real dat
 ## Publishing Resources
 
 Before you begin with the technical integration we suggest that we take the time to read the following guides:
+
 * [Designing ad-based monetization strategy](publishing-ad-guide)
 * [Effective rate-us dialog implementation](publishing-rate-us-guide)
 
 ### Publishing Kit integration
 
 Before we can soft-launch your game, you will have to perform the following steps:
+
 1. Make sure you meet [Playscape's publishing prerequisites](publishing-prerequisites)
 1. [Publishing Kit integration](technical-integration-guide)
  1. Setup your project with PlayScape Publishing Kit
