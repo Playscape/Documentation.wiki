@@ -7,7 +7,7 @@ What's your poison?
 **Support** | [<img src="https://raw.githubusercontent.com/wiki/StartApp-SDK/Documentation/images/support-icon.png" width="117px" height="115px">](mailto:support@playscape.com)
 
 ## Version release notes:
-[Playscape Exchange - Publishing Kit - Release Notes](Playscape Exchange Release Notes)
+[Publishing Kit - Release Notes](Playscape Exchange Release Notes)
 
 ## Known Issues
 [List of known issues](known-issues-latest)
