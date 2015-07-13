@@ -37,33 +37,24 @@ All methods related to reporting feature contains in com.playscape.api.report.Re
 * #### Level progression ####
     Signature of methods related to level progression
 ```java
-    public void reportLevelStarted(String level,
-        int additionalParamsCount,
-        String[] additionalParamsKeys,
-        double[] additionalParamsValues);
+    public void reportLevelStarted(String level, Map<String, Double> additionalParams);
 ```
 ```java
-    public void reportLevelCompleted(String level,
-        int additionalParamsCount,
-        String[] additionalParamsKeys,
-        double[] additionalParamsValues);
+    public void reportLevelCompleted(String level, Map<String, Double> additionalParams);
 ```
 ```java
-    public void reportLevelFailed(String level,
-        int additionalParamsCount,
-        String[] additionalParamsKeys,
-        double[] additionalParamsValues);
+    public void reportLevelFailed(String level, Map<String, Double> additionalParams);
 ```
 
 In place where the your code handles the click operation add the following call to report level progression
 ```java
-    Report.reportLevelStarted(level, size, keysArray, valuesArray);
+    Report.reportLevelStarted(level, additionalParams);
 ```
 ```java
-    Report.reportLevelCompleted(level, size, keysArray, valuesArray);
+    Report.reportLevelCompleted(level, additionalParams);
 ```
 ```java
-    Report.reportLevelFailed(level, size, keysArray, valuesArray);
+    Report.reportLevelFailed(level, additionalParams);
 ```
 
 
@@ -72,10 +63,7 @@ In place where the your code handles the click operation add the following call 
     Signature of methods related to reporting custom flows
     
 ```java
-    public void registerFlow(String type,
-       int stepNameToIdCount,
-       String[] stepNameToIdKeys,
-       int[] stepNameToIdValues);
+    public void registerFlow(String type, Map<String, Integer> stepNameDetails);
 ```
 ```java
     public void startNewFlow(String type);
@@ -84,14 +72,12 @@ In place where the your code handles the click operation add the following call 
     public void reportFlowStep(String flowId,
        String stepName,
        String stepStatus,
-       int detailsCount,
-       String[] detailsKeys,
-       double[] detailsValues);
+       Map<String, Integer> stepNameDetails);
 ```
 
 In place where the your code handles the registering new flow operation add the following call
 ```java
-    Report.registerFlow(type, stepNameToIdCount, stepNameToIdKeys, stepNameToIdValues);
+    Report.registerFlow(type, stepNameDetails);
 ```
 Then, where your code handles stating of new registered flow add the following call
 ```java
@@ -99,7 +85,7 @@ Then, where your code handles stating of new registered flow add the following c
 ```
 Then, where your code handles the reporting flow step operation add the following
 ```java
-    Report.reportFlowStep(flowId, stepName, stepStatus, detailsCount, detailsKeys, detailsValues);
+    Report.reportFlowStep(flowId, stepName, stepStatus, stepNameDetails);
 ```
 
 * #### GMAUX ####
@@ -140,7 +126,7 @@ In place where your code handles reporting custom event operation add the follow
 
     For showing Playscape Exchange Catalog just add to top of your class:
 ```java
-    import com.playscape.exchange.ExchangeManager;
+    import com.playscape.api.exchange.ExchangeManager;
 ```
 
 Then, where the your code handles the click operation add the following call to display the catalog
@@ -165,44 +151,36 @@ Then, where the your code handles the click operation add the following call to 
 ```
 
 For showing ads requires such parameters as:
-  - alignment - How to position the ad.
+  - alignment - How to position the ad. (see com.playscape.api.ads.BannerAlignment)
   - placement - Extra text added with the analytic report of each event related to this ad, can be null.
-  - kind - Kind of video ad to display.
-
-Possible values for 'alignment':
-  - 0 = topMiddle
-  - 1 = topLeft
-  - 2 = topRight
-  - 3 = bottomMiddle
-  - 4 = bottomLeft
-  - 5 = bottomRight
+  - kind - Kind of video/intersititial ad to display. (see com.playscape.api.ads.VideoKind, com.playscape.api.ads.IntersititialAdKind)
 
 Possible values for 'kind':
- - 0 = NonIncentivised - Video which if player watches until the end shouldn't grant any prizes.
- - 1 = Incentivised - Video which if player watches until the end should grant a prize.
+ - NonIncentivised - Video which if player watches until the end shouldn't grant any prizes.
+ - Incentivised - Video which if player watches until the end should grant a prize.
 
 * ### show ads of different types ###
 
     All these classes were designed according to singleton pattern.
 
-IntersitialAd and VideoAd classes have listeners which will be called during intersitial and video ads lifecycle
+IntersitialAd and VideoAd classes have listeners which will be called during intersititial and video ads lifecycle
 ```java
     public class IntersitialAd {
-        public static void displayInterstitialAd(int kind, String placement);
+        public static void displayInterstitialAd(IntersititialAdKind kind, String placement);
         public void setAdListener(InterstitialAdEventListener eventListener);
     }
 ```
 
 ```java
     public class VideoAd {
-       public static void displayVideoAd(int kind, String placement);
+       public static void displayVideoAd(VideoKind kind, String placement);
        public void setAdListener(VideoAdEventListener eventListener);
     }
 ```
 
 ```java
     public class BannerAd {
-       public static void displayBannerAd(int alignment, String placement);
+       public static void displayBannerAd(BannerAlignment alignment, String placement);
        
        public static void hideBannerAd();
             
