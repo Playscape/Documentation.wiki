@@ -2,7 +2,7 @@
 
 **Latest version: 1.11**
 <br></br>
-**Supported Versions: Unity 4.3-4.6**
+**Supported Versions: Unity 4.3-5.0**
 <br></br>
 ## Intro
 |   |   |                        
