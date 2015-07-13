@@ -9,7 +9,3 @@ Use this wiki to easily tap into:
 **Playscape Publishing** | **Playscape Exchange** |
 |--- | --- |
 [<img src="./Images/playscape-publishing.png" width="220px"  height="220px">](playscape-publishing)</img> | [<img src="./Images/playscape-exchange.png" width="220px"  height="220px">](playscape-exchange)</img>
-
-<img src="./Images/APIKey.png">
-
-<img src="./publishing/images/publishing-process.png">
