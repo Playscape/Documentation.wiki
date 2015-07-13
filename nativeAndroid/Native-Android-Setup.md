@@ -60,7 +60,7 @@ playscape.ads.enabled=false
 <a name="step3" />
 ##Step 4, Build your project
 
-To build your project simply run the following line from the ./[[Your Project]]/proj.android/
+To build your project simply run the following line from the ./[[Your Project]]/libproject/
 ```base
 ant release
 ```
