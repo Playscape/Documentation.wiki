@@ -33,7 +33,7 @@ To setup your environment for Android please follow the [**Unity project setup g
 Based on your usage, the following services are should be integrated:
 
 | Feature | PlayScape Exchange | PlayScape Publishing |
-|--|--|--|--|
+|---|---|---|
 |[PlayScape Exchange Catalog](Unity-playscape-exchange)| Must | Must |
 |[Ad Management](Unity-Ads)| Optional | Must | 
 |[Analytics](Unity-Analytics)| Optional | Must |
