@@ -12,7 +12,6 @@
 
 > **NOTES:**
 > - Please note that you need an active account before you can integrate the Publishing Kit
-> - The Publishing Kit incorporates additional functionality other than Playscape Exchange. Those features are beyond the scope of this document
 > - If you have any questions, please contact us via [support@playscape.com](mailto:support@playscape.com)
 
 <br/>
