@@ -3,11 +3,13 @@ Ads are a good monetization engine in free to play games. Ad integration is rela
 In addition, In contrary to other monetization systems, ads require no effort for localization, pricing optimization, etc. PlayScape's Publishing Kit client-side ad mediation platform serves ads from various ad networks. The ads served in rotation according to CPM optimization algorithms that run on PlayScape's BI system.
 
 The Publishing Kit supports three ad formats:
+
 1. Banners
 1. Interstitials
 1. Video (incentivized and non-incentivized)
 
-We have seen many implementation of ads across many titles. Each game should have a tailored experience that matches the flow of the game. When building your ad display policy please consider the following guidelines
+We have seen many implementation of ads across many titles. Each game should have a tailored experience that matches the flow of the game. When building your ad display policy please consider the following guidelines:
+
 1. Implement "Incentivized videos" for minor "goodies" such as "revive", "more lives", "more ammunition", etc. Make sure the value of the incentivized video is well balanced with the game economy and items values. See Appendix 1 for examples
 1. Use interstitial ads in between levels\stages and\or when navigating in game menus. Try to present interstitial ads whenever possible and use rules to enforce the frequency (e.g.: present ad on every level end (success or fail) but no less than 60 seconds between ads.). Do not limit the ads to be just "overlay" or "non-overlay" as such limitations can have negative impact of the fill rate potential and total ads revenues. See Appendix 1 for examples
 1. Use Banner Ads, place them in a way that will not harm the game experience, but still will be visible and attract the eye (and fingers). See Appendix 1 for examples
@@ -26,6 +28,7 @@ On top of the "Start Boost" the user is presented with a "daily bonus", allowing
 
 ## Interstitial Ads
 Interstitial ads are most effective in places that do not interrup the flow of the game (e.g. between levels, when navigating to the menus, etc.). In addition please use the following guidelines:
+
 1. Start display interstitial ads only after the player have completed several in-game scenes.
 1. Display the interstitial ads at the end or at the beginning of a scene (level\ Stage).
 1. Display interstitial once in every couple of times the user navigates to a menu.
