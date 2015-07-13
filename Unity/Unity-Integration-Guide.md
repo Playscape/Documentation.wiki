@@ -29,7 +29,7 @@ To setup your environment for Android please follow the [**Unity project setup g
 <a name="step2" />
 ##Step 2, Integrate Required Features
 
-Based on your usage, the following services are should be integrated:
+Based on the service you are using, the following services should be integrated:
 
 | Feature | PlayScape Exchange | PlayScape Publishing |
 |---|---|---|
