@@ -8,4 +8,4 @@ Use this wiki to easily tap into:
 
 **Playscape Publishing** | **Playscape Exchange** |
 |--- | --- |
-[<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-publishing.png" width="220px"  height="220px">](playscape-publishing)</img> | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-exchange.png" width="220px"  height="220px">](playscape-exchange)</img>
+[<img src="./Images/playscape-publishing.png" width="220px"  height="220px">](playscape-publishing)</img> | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-exchange.png" width="220px"  height="220px">](playscape-exchange)</img>
