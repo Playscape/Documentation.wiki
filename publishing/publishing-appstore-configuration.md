@@ -1,4 +1,5 @@
 The following steps are required before the game can be soft-launched:
+
 1. Make sure that all In-App-Products are configured
 1. Make sure that Google-Plus-Game-Services are configured as well
 1. Move the app to PlayScape's account on Google Play
