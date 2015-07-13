@@ -1,8 +1,10 @@
 [**Home**](Home)
 
-[**Unity Main**](Unity-Integration-Guide)
+[**Unity Integration**](Unity-Integration-Guide)
 
 [**Unity Project Setup**](Unity-Setup-Project)
+
+[**Playscape Exchange**](Unity-playscape-exchange)
 
 [**Analytics**](Unity-Analytics)
 

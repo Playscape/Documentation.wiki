@@ -1,18 +1,11 @@
 Welcome to Playscape Documentation Center.
 
-This wiki is the main source of documentation for developers working with Playscape Publishing Kit. If you are unfamiliar with our services, we recommend that you visit [Playscape Exchange Website](http://exchange.playscape.com/).
+This wiki is the main source of documentation for developers working with Playscape Services.
+Use this wiki to easily tap into:
 
-## Quick navigation
+1. Playscape Publishing - if you are one of the lucky studios that entered into a publishing deal with Playscape - this is the relevant service for you.
+1. Playscape Exchange - A free and automated cross-promotion solution. Playscape Exchange enables developers to exchange users with other developers in the community with no man-in-the-middle or hidden costs. For more information visit [Playscape Exchange Website](http://exchange.playscape.com/).
 
-
-**Cocos2d-x** | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/cocos2dx.png" width="220px"  height="134px">](Cocos2dx-Integration-Guide)
---- | --- 
-**Unity** | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/unity3d.jpg" width="220px" height="154px">](Unity-Integration-Guide) 
-**Native Android** | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/android.png" width="150px" height="150px">](Native-Android-Integration-Guide)
-**Support** | [<img src="https://raw.githubusercontent.com/wiki/StartApp-SDK/Documentation/images/support-icon.png" width="117px" height="115px">](mailto:support@playscape.com)
-
-## Version release notes:
-[Playscape Exchange - Publishing Kit - Release Notes](Playscape Exchange Release Notes)
-
-## Known Issues
-[List of known issues](known-issues-latest)
+**Playscape Publishing** | **Playscape Exchange** |
+|--- | --- |
+[<img src="./images/playscape-publishing.png" width="220px"  height="220px">](playscape-publishing) | [<img src="./images/playscape-exchange.png" width="220px"  height="220px">](playscape-exchange)
