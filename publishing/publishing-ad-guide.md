@@ -1,6 +1,6 @@
 Ads are a good monetization engine in free to play games. Ad integration is relatively easy and does not require major game design efforts and changes. Although sometimes perceived as intrusive, or "dirty", they are they only way of generating money from "non-paying users" (which consists most of your user-base). For most titles we have seen that the usage of ads drives the user Life-Time-Value (LTV) substantially higher. 
 
-In addition, In contrary to other monetization systems, ads require no effort for localization, pricing optimization, etc. PlayScape's Publishing Kit client-side ad mediation platform serves ads from various ad networks. The ads served in rotation according to CPM optimization algorithms that run on PlayScape's BI system.
+In addition, in contrary to other monetization systems, ads require no effort for localization, pricing optimization, etc. PlayScape's Publishing Kit client-side ad mediation platform serves ads from various ad networks. The ads served in rotation according to CPM optimization algorithms that run on PlayScape's BI system.
 
 The Publishing Kit supports three ad formats:
 
