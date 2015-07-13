@@ -24,6 +24,7 @@ Before you begin with the technical integration we suggest that we take the time
 
 * [Designing ad-based monetization strategy](publishing-ad-guide)
 * [Effective rate-us dialog implementation](publishing-rate-us-guide)
+* [Analytics](publishing-analytics) - what do we track, and what analytic hooks should you implement?
 
 ### Publishing Kit integration
 
