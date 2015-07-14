@@ -12,8 +12,8 @@ The system currently supports three types of ad formats:
 
 1. Interstitials - full screen ads
 1. Video Ads - video ads are short commercials that when ended give the player the opportunity to download the offered item – usually an app or a game from an appstore or to go to a web page. Currently, there are two types of video ads:
- 1. Incentivzed Videos - videos that rewards the user with a certain gift, in return for watching them until the end
- 1. Non-incentivized Vidoe = full screen video commercial that do not reward the user with anything
+ 1. Incentivized Videos - videos that rewards the user with a certain gift, in return for watching them until the end
+ 1. Non-incentivized Video = full screen video commercial that do not reward the user with anything
 1. Banners - Rectangular ads that appear in a specified area on the screen
 
 ## API
@@ -56,7 +56,7 @@ In order to fully integrate the ad display you will need to listen to interstiti
 1. Pausing the game when the interstitial is shown
 1. Resuming the game when the interstitial is dismissed or closed
 
-For example, the foloowing code displayes an interstitial of all types, that is displayed in the main-menu of the game. It also sets two listeners (for the sake of example), that print the arguments to the debug console
+For example, the following code displays an interstitial of all types, that is displayed in the main-menu of the game. It also sets two listeners (for the sake of example), that print the arguments to the debug console
 
 
 ```C#
@@ -76,7 +76,7 @@ Interstitials.Instance.OnDisplayEnded += (state, kind) =>
 Interstitials.Instance.Display (Interstitials.Kind.Both, "main-menu");
 ```
 
-> IMORTANT NOTE - For **overlay** interstitials to be closed upon back button (Android only)
+> IMPORTANT NOTE - For **overlay** interstitials to be closed upon back button (Android only)
 
 ```C#
 public void Update() {
@@ -96,8 +96,8 @@ public void Update() {
 
 As described in the intro of this section, the Publishing Kit supports two kinds of videos:
 
-* Non Incentivised – when this kind of video starts, the player cannot cancel it, he must watch it until the end.
-* Incentivised – this kind of video is cancellable by the player, a OnDisplayEnded with a state of “Skipped” will be triggered if the video got canceled, otherwise with a state of “Completed” in which case you should give the player an in-game reward for watching the video, e.g a powerup, , unlock some part of the game, grant coins etc…
+* Non Incentivized – when this kind of video starts, the player cannot cancel it, he must watch it until the end.
+* Incentivized – this kind of video is cancellable by the player, a OnDisplayEnded with a state of “Skipped” will be triggered if the video got canceled, otherwise with a state of “Completed” in which case you should give the player an in-game reward for watching the video, e.g a powerup, , unlock some part of the game, grant coins etc…
 
 The following methods are available for managing video display:
 
