@@ -31,11 +31,11 @@ PlayscapePubKitAndroid
   1. Copy Google play services from <android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/ or alternatively,
 1. Open Eclipse and choose File > Import from the Import dialog expand Android and choose Existing Android Code Into Workspace. Click Next. 
 
-<img src="./nativeAndroid/images/android_eclipse_preparing_workspace.png">
+<img src="./nativeAndroid/images/android_eclipse_preparing_workspace.png" width="400px" heigh="521px">
 
 1. In the Import Projects dialog, enter the path to the directory in which you put the project and click the Refresh button. 
 
-<img src="./nativeAndroid/images/android_eclipse_import_projects.png" width="400px" heigh="521px">
+<img src="./nativeAndroid/images/android_eclipse_import_projects.png">
 
 1. You will now see 3  projects, import both of them into the workspace by clicking Finish. 
 
