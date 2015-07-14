@@ -41,7 +41,7 @@ public static void reportLevelFailed(String level, Map<String, Double> additiona
 ### Wallet Operations
 
 Some games make use of a virtual currency system. Currencies can be earned, bought (Deposited) or spent (Withdrawn). When such changes are made to the balance of the user's wallet, the following event should be reported. Using this event our system checks the balance of the economy and finds correlation between VC usage and conversions to paying users
-``Java
+```Java
 /**
  * Reports of a wallet related operation.
  * @param operation Operation to report (Deposit = 0; Withdraw = 1)
