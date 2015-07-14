@@ -1,7 +1,7 @@
 <a name="top" />
 ##Playscape Analytics
 
-Playscape's Publishing Kit enables developers to get deep business insights about their games. This is achieved by sending analytics events to Playscape's data warehouse, where they are later analysed by our team of data experts. While many anatlyic events are gathered automatically, some deeper insights require manual integration. This section explains, in details, the technical integration process:
+Playscape's Publishing Kit enables developers to get deep business insights about their games. This is achieved by sending analytics events to Playscape's data warehouse, where they are later analysed by our team of data experts. While many analytic events are gathered automatically, some deeper insights require manual integration. This section explains, in details, the technical integration process:
 
 ### Getting Started
 To use the API you first need to add the following line at the top of your script:
