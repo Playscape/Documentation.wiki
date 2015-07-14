@@ -33,7 +33,7 @@ Based on the service you are using, the following services should be integrated:
 
 | Feature | PlayScape Exchange | PlayScape Publishing |
 |---|---|---|
-|[PlayScape Exchange](Unity-playscape-exchange)| <img src="./Images/must.png"/> | <img src="./Images/must.png"/> |
+|[PlayScape Exchange](Unity-playscape-exchange)| <img src="./Images/must.png"/> | <img src="./Images/must.png" width="15px" height="45px"/> |
 |[Analytics](Unity-Analytics)| <img src="./Images/optional.png"/>| <img src="./Images/must.png"/> |
 |[Ad Management](Unity-Ads)| <img src="./Images/optional.png"/> | <img src="./Images/must.png"/> | 
 
