@@ -59,6 +59,26 @@ public void ReportWalletOperation(WalletOperation operation, string dealType, st
 
 [Back to top](#top)
 
+### Rate-Us Dialog
+
+As mentioned in the publishing article, optimizing the rate-us dialog and flow can help you increase your game's rating. To track how effective is your dialog in making users rate your games the following methods are available. Make sure you use them to track the rate-us flow in your game.
+
+```C#
+/// <summary>
+/// Reports that a rate-us dialog has been displayed to the user
+/// </summary>
+public void ReportRatingDialogShow()
+
+/// <summary>
+/// Reprots an acceptance of a rate-us dialog
+/// </summary>
+public void ReportRatingDialogYes()
+
+/// <summary>
+/// Reports a dismissal of a rate-us dialog
+/// </summary>
+public void ReportRatingDialogNo()
+```
 ### Custom Flows - Optional, Advanced
 
 The Report class support the reporting of custom flows, by which you can describe anything that goes on in your game. There are several methods that we should use when integrating flows:
