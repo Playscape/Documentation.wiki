@@ -30,21 +30,36 @@ Interstitials are full screen ads with which the user must interact to continue 
 * Overlay interstitial is a view that’s created above your game view, in that case, pausing and resuming the game is on the developer.
 * Non Overlay interstitials are new windows (new Activity in Android) that are opened over your game’s window which means that the operating systems pauses the game for you.
 
-To display an interstitial:
+To display an interstitial use the following methods of the **Interstitials** class:
 
 ```C#
-Interstitials.Instance.Display (Interstitials.Kind.NonOverlay, "main-menu");
-```
-Where Kind can be also Interstitials.Kind.Overlay, and the second argument is sent to Playscape so that the placement of that ad is known and can be analysed.
+/// <summary>
+/// Displays the an interstitial ad
+/// </summary>
+/// <param name="kind">The type of interstitial (Overlay, Non-Overlay or Both)</param>
+/// <param name="placement">Extra text added with the analytic report of each event related to this ad to indetify it, can be null.</param>
+public void Display(Kind kind, string placement);
 
-In order to fully integrate the add you will need to listen to interstitial events to either for two purposes:
+/// <summary>
+/// Occurs when an interstitial ad is shown on the screen.
+/// </summary>
+public event Action<Kind> OnShown;
+
+/// <summary>
+/// Occurs when display has ended - either user closed it, clicked it or display failed altogether.
+/// </summary>
+public event Action<State, Kind> OnDisplayEnded;	
+```
+> NOTE: The "kind" argument of the "Display" method is meant for advance usage, in order to prevent certain types of interstitials in case technical issues occur. It is advisable to always pass "Both"
+
+In order to fully integrate the ad display you will need to listen to interstitial events to either for two purposes:
 1. Pausing the game when the interstitial is shown
 1. Resuming the game when the interstitial is dismissed or closed
 
-To listen to interstitial events register on the following events:
+For example, the foloowing code displayes an interstitial of all types, that is displayed in the main-menu of the game. It also sets two listeners (for the sake of example), that print the arguments to the debug console
+
 
 ```C#
-
 // this is triggered when the interstitial ad is shown
 Interstitials.Instance.OnShown += (kind) => {
     Debug.Log ("InterstitialOnShown: " + kind);
@@ -57,7 +72,10 @@ Interstitials.Instance.OnDisplayEnded += (state, kind) =>
     Debug.Log ("InterstitialDisplayEnded: " + state + " " + kind);
     GUI.enabled = true;
 };
+
+Interstitials.Instance.Display (Interstitials.Kind.Both, "main-menu");
 ```
+
 > IMORTANT NOTE - For **overlay** interstitials to be closed upon back button (Android only)
 
 ```C#
@@ -81,18 +99,28 @@ As described in the intro of this section, the Publishing Kit supports two kinds
 * Non Incentivised – when this kind of video starts, the player cannot cancel it, he must watch it until the end.
 * Incentivised – this kind of video is cancellable by the player, a OnDisplayEnded with a state of “Skipped” will be triggered if the video got canceled, otherwise with a state of “Completed” in which case you should give the player an in-game reward for watching the video, e.g a powerup, , unlock some part of the game, grant coins etc…
 
-To display a video simply call the Display method as follows:
+The following methods are available for managing video display:
 
 ```C#
-Videos.Instance.Display (Videos.Kind.Incentivised, "get-more-coins");
+/// <summary>
+/// Displays the a video ad
+/// </summary>
+/// <param name="kind">the type of video to display (incentivized/non-invcentivized)</param>
+/// <param name="placement">Extra text added with the analytic report of each event related to this ad, can be null.</param>
+public void Display(Kind kind, string placement);
+
+/// <summary>
+/// Occurs when an video  display has ended - either user skipped it, watched until its end or display failed altogether.
+/// </summary>
+public event Action<State, Kind> OnDisplayEnded;
 ```
 
-Note that you can change the kind of video Videos.Kind enum. The second argument is sent to Playscape so that the placement of that ad is known and can be analysed.
+The following exmaple shows how to use the methods above, in order to display an incentivized video and print the state of the video and it's kind when the display ends. Note the usage of the placement string - it is used to identify the placement of the incentivized video for later analysis.
 
-To listen to OnDisplayEnded event simply register to an event described below:
 ```C#
 Videos.Instance.OnDisplayEnded += (state, kind) => Debug.Log ("VideosDisplayEnded: " + state + " " + kind);
-```
+
+Videos.Instance.Display (Videos.Kind.Incentivised, "get-more-coins");
 
 [Back to top](#top)
 
@@ -100,16 +128,39 @@ Videos.Instance.OnDisplayEnded += (state, kind) => Debug.Log ("VideosDisplayEnde
 
 Banners are the easiest to use, as no listeners logic is required. Due to the nature of the API provided by the underlying ad networks, you cannot control the absolute coordinates of the ad unit. Instead, you can choose one of several anchors.
 
-To display a banner refer to the following example:
+The following methods are available to manage Banner ads display:
 
 ```C#
-Banners.Instance.Display(Banners.BannerAlignment.topMiddle, "ingame");
+/// <summary>
+/// Display a banner ad.
+/// </summary>
+/// <param name="alignment">How to position the ad.</param>
+/// <param name="placement">Extra text added with the analytic report of each event related to this ad, can be null.</param>
+public void Display(BannerAlignment alignment, string placement);
+
+/// <summary>
+/// Hide this instance.
+/// </summary>
+public void Hide();
+
+/// <summary>
+/// Determines if banner is shown.
+/// </summary>
+/// <value><c>true</c> if banner is shown.</value>
+public bool IsBannerShown;
 ```
 Note that you can change the banner’s alignment using the Banners.BannerAlignment enum, this will determine where the banner is placed on the screen. The second argument is sent to Playscape so that the placement of that ad is known and can be analysed.
 
-You can also determine whether a banner is shown:
+
+The following example shows a banner, hides it and prints its display state:
+
+```C#
+Banners.Instance.Display(Banners.BannerAlignment.topMiddle, "ingame");
+Banners.Instance.Hide();
 
 bool isBannerShown = Banners.Instance.IsBannerShown;
+Debug.Log ("IsBannerShown: + " isBannerShown);
+```
 
 [Back to top](#top)
 
