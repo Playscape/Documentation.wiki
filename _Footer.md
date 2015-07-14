@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-footer.png></img>
+<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-footer.png"></img>
