@@ -11,7 +11,7 @@ Playscape's publishing kit is delivered with an easy to use ad management system
 The system currently supports three types of ad formats:
 
 1. Interstitials - full screen ads
-1. Video Ads - video ads are short commercials that when ended give the player the opportunity to download the offered item ñ usually an app or a game from an appstore or to go to a web page. Currently, there are two types of video ads:
+1. Video Ads - video ads are short commercials that when ended give the player the opportunity to download the offered item ‚Äì usually an app or a game from an appstore or to go to a web page. Currently, there are two types of video ads:
  1. Incentivzed Videos - videos that rewards the user with a certain gift, in return for watching them until the end
  1. Non-incentivized Vidoe = full screen video commercial that do not reward the user with anything
 1. Banners - Rectangular ads that appear in a specified area on the screen
@@ -25,10 +25,10 @@ using Playscape.Ads;
 
 ### Interstitial Ads
 
-Interstitials are full screen ads with which the user must interact to continue ñ either by closing or clicking them which usually leads to an app store or opens a browser app. The Publishing Kit supports two kinds of interstitials ñ Overlay and Non Overlay:
+Interstitials are full screen ads with which the user must interact to continue ‚Äì either by closing or clicking them which usually leads to an app store or opens a browser app. The Publishing Kit supports two kinds of interstitials ‚Äì Overlay and Non Overlay:
 
-* Overlay interstitial is a view thatís created above your game view, in that case, pausing and resuming the game is on the developer.
-* Non Overlay interstitials are new windows (new Activity in Android) that are opened over your gameís window which means that the operating systems pauses the game for you.
+* Overlay interstitial is a view that‚Äôs created above your game view, in that case, pausing and resuming the game is on the developer.
+* Non Overlay interstitials are new windows (new Activity in Android) that are opened over your game‚Äôs window which means that the operating systems pauses the game for you.
 
 To display an interstitial use the following methods of the **Interstitials** class:
 
@@ -96,8 +96,8 @@ public void Update() {
 
 As described in the intro of this section, the Publishing Kit supports two kinds of videos:
 
-* Non Incentivised ñ when this kind of video starts, the player cannot cancel it, he must watch it until the end.
-* Incentivised ñ this kind of video is cancellable by the player, a OnDisplayEnded with a state of ìSkippedî will be triggered if the video got canceled, otherwise with a state of ìCompletedî in which case you should give the player an in-game reward for watching the video, e.g a powerup, , unlock some part of the game, grant coins etcÖ
+* Non Incentivised ‚Äì when this kind of video starts, the player cannot cancel it, he must watch it until the end.
+* Incentivised ‚Äì this kind of video is cancellable by the player, a OnDisplayEnded with a state of ‚ÄúSkipped‚Äù will be triggered if the video got canceled, otherwise with a state of ‚ÄúCompleted‚Äù in which case you should give the player an in-game reward for watching the video, e.g a powerup, , unlock some part of the game, grant coins etc‚Ä¶
 
 The following methods are available for managing video display:
 
@@ -115,12 +115,13 @@ public void Display(Kind kind, string placement);
 public event Action<State, Kind> OnDisplayEnded;
 ```
 
-The following exmaple shows how to use the methods above, in order to display an incentivized video and print the state of the video and it's kind when the display ends. Note the usage of the placement string - it is used to identify the placement of the incentivized video for later analysis.
+The following exmaple shows how to use the methods above, in order to display an incentivized video and print the state of the video and its kind when the display ends. Note the usage of the placement string - it identifies the placement of the incentivized video for later analysis.
 
 ```C#
 Videos.Instance.OnDisplayEnded += (state, kind) => Debug.Log ("VideosDisplayEnded: " + state + " " + kind);
 
 Videos.Instance.Display (Videos.Kind.Incentivised, "get-more-coins");
+```
 
 [Back to top](#top)
 
@@ -149,7 +150,7 @@ public void Hide();
 /// <value><c>true</c> if banner is shown.</value>
 public bool IsBannerShown;
 ```
-Note that you can change the bannerís alignment using the Banners.BannerAlignment enum, this will determine where the banner is placed on the screen. The second argument is sent to Playscape so that the placement of that ad is known and can be analysed.
+Note that you can change the banner‚Äôs alignment using the Banners.BannerAlignment enum, this will determine where the banner is placed on the screen. The second argument is sent to Playscape so that the placement of that ad is known and can be analysed.
 
 
 The following example shows a banner, hides it and prints its display state:
