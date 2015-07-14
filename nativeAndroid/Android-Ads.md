@@ -238,6 +238,6 @@ AdsDisplayingManager.disableAds()
 To enable ads back use:
 
 ```Java
-AdsDisplayingManager.Instance.enableAds()
+AdsDisplayingManager.enableAds()
 ```
 [Back to top](#top)
