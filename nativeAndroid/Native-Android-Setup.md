@@ -1,5 +1,27 @@
 This document will guide you through the process of configuring your Android project
 
+## Plugin Structure
+
+The figure below provides a visual view of the plugin structure
+
+``` txt
+PlayscapePubKitAndroid
+  |-- docs                  // contains all documentation files
+  |-- build
+  |   |--' custom_rules.xml // Our custom build step - should be copied in project root
+  |   |--' tools            
+  |-- ManifestTemplate  
+  |   |--' TemplateAndroidManifest.xml // A basic manifest to use - should be merged with developer's AndroidManifest.xml file)
+  |-- libproject            // contains the android ant library 
+  |   |-- src               
+  |   |-- libs              
+  |   |-- res               
+  |   |-- assets            
+  |   |-- gen               
+  |   |--` build.xml        
+  |   |--' AndroidManifest.xml 
+  |   |--' project.properties  
+```
 <a name="step1" />
 ##Step 1, Preparing the workspace
 
