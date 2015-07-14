@@ -53,6 +53,7 @@ public event Action<State, Kind> OnDisplayEnded;
 > NOTE: The "kind" argument of the "Display" method is meant for advance usage, in order to prevent certain types of interstitials in case technical issues occur. It is advisable to always pass "Both"
 
 In order to fully integrate the ad display you will need to listen to interstitial events to either for two purposes:
+
 1. Pausing the game when the interstitial is shown
 1. Resuming the game when the interstitial is dismissed or closed
 
