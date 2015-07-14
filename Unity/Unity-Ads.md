@@ -5,7 +5,7 @@ Playscape's publishing kit is delivered with an easy to use ad management system
 
 1. Automatic optimization - ad waterfall (ad provider order) is continuously optimized per app, per operating system, per country and ad placement.
 1. Easy-to-use APIs - Ad providers are abstracted with a common, single API layer
-1. Reporitng - data is collected automatically from all ad providers and presented to the developer in a way that is visible and easy to understand.
+1. Reporting - data is collected automatically from all ad providers and presented to the developer in a way that is visible and easy to understand.
 
 ## Ad Formats
 The system currently supports three types of ad formats:
