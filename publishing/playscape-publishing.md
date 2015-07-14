@@ -26,11 +26,11 @@ To help you with the publishing process Playscape provides a Publishing Kit - a 
 1. Ad Monetization system - An easy-to-use, yet powerful mediation platform responsible of optimizing ad related revenues.
 1. PlayScape's cross promotion and traffic exchange platform – providing access to our cross-promotion network.
 
-Before you make your first steps with the technical integration, we suggest that we take the time to read the following guides:
+Before you make your first steps with the technical integration, we suggest that you take the time to read the following guides:
 
+* [Analytics](publishing-analytics) - The basis for the Predictive Launch is our analytic platform. Read about it here
 * [Designing ad-based monetization strategy](publishing-ad-guide) - the type of ad formats you should implement in your title, and design patterns we found to be effective
 * [Effective rate-us dialog implementation](publishing-rate-us-guide) - improving your games rating using an effective "rate-us" implementation
-* [Analytics](publishing-analytics) - The basis for our Predictive Launch is our analytic platform. Read about it here
 
 ### Publishing Kit integration
 

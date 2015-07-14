@@ -19,8 +19,8 @@ During the soft-launch process we analyze three aspects of the game and answer s
  * What's the advertising cost required to get quality installations for your game?
  * How effective is your social system in creating organic distribution for your app?
 
-Answering those question requires getting a lot of data and analysing it into useful information. The Publishing Kit contains an analtyics sub-system used for collecting various types of events and sending them to Playscape's data center where events are then processed. Many events are covered by the publishing kit and gathered automatically without any manual coding. The following events, are currently collected manually and you will need to integrate them by yourself (if some of them are related to features that do not exist in your game, please ignore them):
+Answering those questions requires getting a lot of data and analyzing it into useful information. The Publishing Kit contains an analtyics sub-system used for collecting various types of events and sending them to Playscape's data center where events are then processed. Many events are covered by the publishing kit and gathered automatically without any manual coding. The following events, are currently collected manually and you will need to integrate them by yourself (if some of them are related to features that do not exist in your game, please ignore them):
 
-1. Level events – used to analyse user progression throughout the game. They are used to measure you users learning curve and onboarding process
-1. Wallet events – used to understand and optimize the virtual economy of your title, in cases where a virtual currency system is used.
-1. Rate us – used to understand and optimize the "rate-us" dialog
+1. Level events â€“ used to analyse user progression throughout the game. They are used to measure you users learning curve and onboarding process
+1. Wallet events â€“ used to understand and optimize the virtual economy of your title, in cases where a virtual currency system is used.
+1. Rate us â€“ used to understand and optimize the "rate-us" dialog
