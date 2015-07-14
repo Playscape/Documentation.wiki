@@ -2,7 +2,7 @@
 
 [**Unity Integration**](Unity-Integration-Guide)
 
-[**Unity Project Setup**](Unity-Setup-Project)
+[**Project Setup**](Unity-Setup-Project)
 
 [**Playscape Exchange**](Unity-playscape-exchange)
 

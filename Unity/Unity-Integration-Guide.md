@@ -34,7 +34,7 @@ Based on the service you are using, the following services should be integrated:
 | Feature | PlayScape Exchange | PlayScape Publishing |
 |---|---|---|
 |[PlayScape Exchange Catalog](Unity-playscape-exchange)| Must | Must |
-|[Ad Management](Unity-Ads)| Optional | Must | 
 |[Analytics](Unity-Analytics)| Optional | Must |
+|[Ad Management](Unity-Ads)| Optional | Must | 
 
 [Back to top](#top)
