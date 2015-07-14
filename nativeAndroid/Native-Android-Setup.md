@@ -35,7 +35,7 @@ PlayscapePubKitAndroid
 
 1. In the Import Projects dialog, enter the path to the directory in which you put the project and click the Refresh button. 
 
-<img src="./nativeAndroid/images/android_eclipse_import_projects.png">
+<img src="./nativeAndroid/images/android_eclipse_import_projects.png" width="400px" heigh="521px">
 
 1. You will now see 3  projects, import both of them into the workspace by clicking Finish. 
 
