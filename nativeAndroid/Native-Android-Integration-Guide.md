@@ -16,27 +16,10 @@
 <br></br>
 <a name="step1" />
 ##Step 1, Setup your environment
-The figure below provides a visual view of the plugin structure
 
-``` txt
-PlayscapePubKitAndroid
-  |-- docs                  // contains all documentation files
-  |-- build
-  |   |--' custom_rules.xml // Our custom build step - should be copied in project root
-  |   |--' tools            
-  |-- ManifestTemplate  
-  |   |--' TemplateAndroidManifest.xml // A basic manifest to use - should be merged with developer's AndroidManifest.xml file)
-  |-- libproject            // contains the android ant library 
-  |   |-- src               
-  |   |-- libs              
-  |   |-- res               
-  |   |-- assets            
-  |   |-- gen               
-  |   |--` build.xml        
-  |   |--' AndroidManifest.xml 
-  |   |--' project.properties  
-```
+To setup your environment for Android please follow the [**Native Android project setup guide**](Native-Android-Setup)
 
+[Back to top](#top)
 <br></br>
 <a name="step2" />
 ##Step 2, Integrate Required Features
@@ -45,9 +28,9 @@ Based on the service you are using, the following services should be integrated:
 
 | Feature | PlayScape Exchange | PlayScape Publishing |
 |---|---|---|
-|[PlayScape Exchange](Android-playscape-exchange)| Must | Must |
-|[Analytics](Android-Analytics)| Optional | Must |
-|[Ad Management](Android-Ads)| Optional | Must | 
+|[PlayScape Exchange](Android-playscape-exchange)| <img src="./Images/must.png" height="15px" width="45px"/> | <img src="./Images/must.png" height="15px" width="45px"/> |
+|[Analytics](Android-Analytics)| <img src="./Images/optional.png" width="80px" height="15px"/>| <img src="./Images/must.png" height="15px" width="45px"/> |
+|[Ad Management](Android-Ads)| <img src="./Images/optional.png" width="80px" height="15px"/> | <img src="./Images/must.png" height="15px" width="45px"/> | 
 
 [Back to top](#top)
 
