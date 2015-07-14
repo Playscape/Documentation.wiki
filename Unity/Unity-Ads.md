@@ -251,7 +251,7 @@ public enum BannerAlignment {
 	bottomRight
 }
 ```
-The example below displays a banner on the top-middle location on the scrren, hides it and prints its display state:
+The example below displays a banner on the top-middle location on the screen, hides it and prints its display state:
 
 ```C#
 Banners.Instance.Display(Banners.BannerAlignment.topMiddle, "ingame");

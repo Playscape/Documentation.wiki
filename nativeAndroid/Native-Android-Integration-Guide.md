@@ -16,7 +16,7 @@
 <br></br>
 <a name="step1" />
 ##Step 1, Setup your environment
-The plugin supports Android only. The figure below provides a visual view of the plugin's structure
+The figure below provides a visual view of the plugin structure
 
 ``` txt
 PlayscapePubKitAndroid
@@ -37,24 +37,17 @@ PlayscapePubKitAndroid
   |   |--' project.properties  
 ```
 
-### Setup for a Android OS
-* To setup your environment for Android please follow the [**Android Setup Guide**](Native-Android-Setup)
-
-[Back to top](#top)
-
 <br></br>
 <a name="step2" />
-##Step 2, Integrate Playscape Exchange
-Now that your game builds and runs all is left is placing a button that activates the catalog of Playscape Exchange. We recommend adding the button in the main menu, where it gets enough exposure, but doesn't break the flow of the game.
+##Step 2, Integrate Required Features
 
-At the top of your source file add the following
-```java
-import com.playscape.exchange.ExchangeManager;
-```
+Based on the service you are using, the following services should be integrated:
 
-Then, where the your code handles the click operation add the following call to display the catalog
-```java
-ExchangeManager.getInstance().showCatalog();
-```
+| Feature | PlayScape Exchange | PlayScape Publishing |
+|---|---|---|
+|[PlayScape Exchange](Android-playscape-exchange)| Must | Must |
+|[Analytics](Android-Analytics)| Optional | Must |
+|[Ad Management](Android-Ads)| Optional | Must | 
 
 [Back to top](#top)
+
