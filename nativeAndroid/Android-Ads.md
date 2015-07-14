@@ -88,7 +88,7 @@ For example, the following code displays an interstitial of all types and indica
 
 ```Java
 // first set the listener
-IntersitialAd.getInstance().setAdListener(new InterstitialAdEventListener {
+IntersitialAd.getInstance().setAdListener(new InterstitialAdEventListener() {
 
 	// this is triggered when the interstitial ad is shown
     public void onShown(IntersititialAdKind kind) {
@@ -161,7 +161,7 @@ The following example shows how to use the methods above, in order to display an
 
 ```Java
 // first set the listener
-VideoAd.getInstance().setAdListener(new VideoAdEventListener {
+VideoAd.getInstance().setAdListener(new VideoAdEventListener() {
 
 	// this is triggered when the video ad play ends
 	public void onEnded(State state, VideoKind kind)  {
