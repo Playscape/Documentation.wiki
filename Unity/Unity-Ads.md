@@ -50,9 +50,44 @@ public event Action<Kind> OnShown;
 /// </summary>
 public event Action<State, Kind> OnDisplayEnded;	
 ```
-> NOTE: The "kind" argument of the "Display" method is meant for advance usage, in order to prevent certain types of interstitials in case technical issues occur. It is advisable to always pass "Both"
+There are two enumerators you should will be using when implementing the API:
 
-In order to fully integrate the ad display you will need to listen to interstitial events to either for two purposes:
+1. **Kind** - which determines the type of overlay that can be displayed in the location. Note that the "**Kind** is meant for advance usage, in order to prevent certain types of interstitials from being displayed. It is advisable to always pass "Both" to the **Display** method
+1. **State** - used by the OnDisplayEnded event to indicate why the intersitial is no longer visible
+
+The two enums are decribed in details below:
+
+```C#
+/// <summary>
+/// Kinds of interstitials you can request.
+/// </summary>
+public enum Kind {
+	/// <summary>
+	/// Interstitials which are displayed as a view on top of the game, the game isn't paused automatically.
+	/// </summary>
+	Overlay,
+	/// <summary>
+	/// Interstitials which are opened as a new window e.g Activity in Android, which pause the game.
+	/// </summary>
+	NonOverlay,
+
+	/// <summary>
+	/// Both Overlay, and NonOverlay
+	/// </summary>
+	Both
+}
+
+/// <summary>
+/// The state of an interstitials when display has ended
+/// </summary>
+public enum State {
+	Failure,
+	Skipped,
+	Clicked
+}
+```
+
+In order to fully integrate the ad display you will need to listen to interstitial events for two purposes:
 
 1. Pausing the game when the interstitial is shown
 1. Resuming the game when the interstitial is dismissed or closed
@@ -115,7 +150,37 @@ public void Display(Kind kind, string placement);
 /// </summary>
 public event Action<State, Kind> OnDisplayEnded;
 ```
+When using either the **OnDisplayEnded** event or the **Display** method two enums are used:
 
+1. **Kind** - representing the type of Video being displayed
+1. **State** - indicating why the video ad display has ended.
+
+Below is the detailed description of the enums and their values:
+```C#
+/// <summary>
+/// Kind of video ad to display.
+/// </summary>
+public enum Kind {
+	/// <summary>
+	/// Video which if player watches until the end shouldn't grant any prizes.
+	/// </summary>
+	NonIncentivised,
+	/// <summary>
+	/// Video which if player watches until the end should grant a prize.
+	/// </summary>
+	Incentivised
+}
+
+		
+/// <summary>
+/// Indicates the state of the ad after it has been displayed
+/// </summary>
+public enum State {
+	Completed,
+	Skipped,
+	Failed
+}
+```
 The following exmaple shows how to use the methods above, in order to display an incentivized video and print the state of the video and its kind when the display ends. Note the usage of the placement string - it identifies the placement of the incentivized video for later analysis.
 
 ```C#
@@ -153,8 +218,40 @@ public bool IsBannerShown;
 ```
 Note that you can change the banner’s alignment using the Banners.BannerAlignment enum, this will determine where the banner is placed on the screen. The second argument is sent to Playscape so that the placement of that ad is known and can be analysed.
 
+The following alignment values are available:
 
-The following example shows a banner, hides it and prints its display state:
+```C#
+/// <summary>
+/// alignment of the given banners.
+/// </summary>
+public enum BannerAlignment {
+	/// <summary>
+	/// The top middle.
+	/// </summary>
+	topMiddle,
+	/// <summary>
+	/// The top left.
+	/// </summary>
+	topLeft,
+	/// <summary>
+	/// The top right.
+	/// </summary>
+	topRight,
+	/// <summary>
+	/// The bottom middle.
+	/// </summary>
+	bottomMiddle,
+	/// <summary>
+	/// The bottom left.
+	/// </summary>
+	bottomLeft,
+	/// <summary>
+	/// The bottom right.
+	/// </summary>
+	bottomRight
+}
+```
+The example below displays a banner on the top-middle location on the scrren, hides it and prints its display state:
 
 ```C#
 Banners.Instance.Display(Banners.BannerAlignment.topMiddle, "ingame");
