@@ -1,7 +1,7 @@
 <a name="top" />
 #Playscape Ad Subsystem
 
-Playscape's publishing kit is delivered with an easy to use ad management system. This sub-system optimizes ad revenues using by using multiple ad providers and a smart backend that selects the right provider based on past performance. The advantage of using this component is as follows:
+Playscape's publishing kit is delivered with an easy to use ad management system. This sub-system optimizes ad revenues by using multiple ad providers and a smart backend that selects the right provider based on past performance. The advantage of using this component is as follows:
 
 1. Automatic optimization - ad waterfall (ad provider order) is continuously optimized per app, per operating system, per country and ad placement.
 1. Easy-to-use APIs - Ad providers are abstracted with a common, single API layer
