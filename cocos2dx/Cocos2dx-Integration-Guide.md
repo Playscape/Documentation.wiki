@@ -12,7 +12,7 @@
 > - Please note that you need an active account before you can integrate the Publishing Kit
 > - The plugin was tested against Cocos2D-X 2.2.3.
 > - In iOS, the static libraries of the plugin are linked against stdc++ STL.
-> - In Android the static libraries are linked against a shared version of gnustl to avoid overhead.We chose those versions of STL due to Unity being linked against stdc++ in iOS, otherwise Unity's linkage will fail. 
+> - In Android the static libraries are linked against a shared version of gnustl to avoid overhead.
 > - If you have any questions, please contact us via [support@playscape.com](mailto:support@playscape.com). 
 
 
@@ -30,21 +30,14 @@ The plugin supports both Android and iOS. However, Playscape Exchange, is only s
 
 <br></br>
 <a name="step2" />
-##Step 2, Integrate Playscape Exchange
-Now that your game builds and runs all is left is placing a button that activates the catalog of Playscape Exchange. We recommend adding the button in the main menu, where it gets enough exposure, but doesn't break the flow of the game.
+##Step 2, Integrate Required Features
 
-At the top of your source file add the following
-```cpp
-#include "CatalogX.h"
+Based on the service you are using, the following services should be integrated:
 
-using namespace playscape::catalog;
-```
-
-Then, where the your code handles the click operation add the following call to display the catalog
-```cpp
-CatalogX::showCatalog();
-```
-> **IMPORTANT NOTE:**
-> - the ability to show Playscape exchange catalog is supported on android only at time of writing, if used in iOS nothing will happen, the calls are NOOP.
+| Feature | PlayScape Exchange | PlayScape Publishing |
+|---|---|---|
+|[PlayScape Exchange](Cocos2dx-playscape-exchange)| <img src="./Images/must.png" height="15px" width="45px"/> | <img src="./Images/must.png" height="15px" width="45px"/> |
+|[Analytics](Cocos2dx-Analytics)| <img src="./Images/optional.png" width="80px" height="15px"/>| <img src="./Images/must.png" height="15px" width="45px"/> |
+|[Ad Management](Cocos2dx-Ads)| <img src="./Images/optional.png" width="80px" height="15px"/> | <img src="./Images/must.png" height="15px" width="45px"/> | 
 
 [Back to top](#top)

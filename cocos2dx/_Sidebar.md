@@ -1,7 +1,13 @@
 [**Home**](Home)
 
-[**Cocos2dx Main**](Cocos2dx-Integration-Guide)
+[**Cocos2d-x Integration**](Cocos2dx-Integration-Guide)
 
-[**Cocos2dx Android Setup**](Cocos2dx-Android-Setup)
+[**Project Setup Android**](Cocos2dx-Android-Setup)
 
-[**Cocos2dx iOS Setup**](Cocos2dx-iOS-Setup)
+[**Project Setup iOS**](Cocos2dx-iOS-Setup)
+
+[**Playscape Exchange**](Cocos2dx-playscape-exchange)
+
+[**Analytics**](Cocos2dx-Analytics)
+
+[**Ad Management**](Cocos2dx-Ads)
