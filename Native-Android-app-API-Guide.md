@@ -10,7 +10,7 @@ All methods related to reporting feature contains in com.playscape.api.report.Re
 
     Signature of method related to wallet operation
 ```java
-    public void reportWalletOperation(int walletOperation, String dealType, String transactionId, double amount, String currency, String source, String flow, String item, int walletResult, String reason);
+    public void reportWalletOperation(WalletOperation operation, String dealType, String transactionId, double amount, String currency, String source, String flow, String item, WalletResult result, String reason);
 ```
 
   In place where the your code handles the click operation add the following call to report wallet operation
@@ -19,16 +19,16 @@ All methods related to reporting feature contains in com.playscape.api.report.Re
     Report.reportWalletOperation(walletOperation, dealType, transactionID, amount, currency, source, flow, step, item, walletResult, reason);
 ```
 
-  Wallet operations can be:
+  Wallet operations can be (enum that resides in com.playscape.report.utils):
 
-    - 0 = Deposit
-    - 1 = Withdraw
+    - WalletOperation.Deposit
+    - WalletOperation.Withdraw
 
-  Wallet results can be: 
+  Wallet results can be (enum that resides in com.playscape.report.utils):
 
-    - 0 = Success
-    - 1 = Failed
-    - 2 = Cancel
+    - WalletResult.Success
+    - WalletResult.Failed
+    - WalletResult.Cancel
 
 * #### Purchase Events ####
 
