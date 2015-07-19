@@ -16,7 +16,7 @@ All methods related to reporting feature contains in com.playscape.api.report.Re
   In place where the your code handles the click operation add the following call to report wallet operation
 
 ```java
-    Report.reportWalletOperation(walletOperation, dealType, transactionID, amount, currency, source, flow, step, item, walletResult, reason);
+    Report.reportWalletOperation(walletOperation.Deposit, dealType, transactionID, amount, currency, source, flow, step, item, result, reason);
 ```
 
   Wallet operations can be (enum that resides in com.playscape.report.utils):
@@ -66,10 +66,10 @@ In place where the your code handles the click operation add the following call 
     public void registerFlow(String type, Map<String, Integer> stepNameDetails);
 ```
 ```java
-    public void startNewFlow(String type);
+    public FlowInstance startNewFlow(String type);
 ```
 ```java
-    public void reportFlowStep(String flowId,
+    public void reportFlowStep(FlowInstance flow,
        String stepName,
        String stepStatus,
        Map<String, Integer> stepNameDetails);
@@ -81,11 +81,11 @@ In place where the your code handles the registering new flow operation add the 
 ```
 Then, where your code handles stating of new registered flow add the following call
 ```java
-    Report.startNewFlow(type);
+    FlowInstance flow = Report.startNewFlow(type);
 ```
 Then, where your code handles the reporting flow step operation add the following
 ```java
-    Report.reportFlowStep(flowId, stepName, stepStatus, stepNameDetails);
+    Report.reportFlowStep(flow, stepName, stepStatus, stepNameDetails);
 ```
 
 * #### GMAUX ####
