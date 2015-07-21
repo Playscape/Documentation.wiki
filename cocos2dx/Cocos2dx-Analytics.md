@@ -30,11 +30,11 @@ Report::getInstance().ReportSocialSubmitScore(42);
 Analyzing user progression is key in understanding the underlying cause of retention, churn and usage. The progression API was built to track level based games, but it can also be used to track progression based on rank (every rank is can be considered as a level). The following methods are used to report progression events:
 
 ```cpp
-void playscape::Report::ReportLevelStarted(const string &level, const map< string, double > &additionalParams)
+void playscape::Report::ReportLevelStarted(const string &level, const map< string, double > &additionalParams);
 
-void playscape::Report::ReportLevelCompleted(const string &level, const map< string, double > &additionalParams)
+void playscape::Report::ReportLevelCompleted(const string &level, const map< string, double > &additionalParams);
 
-void playscape::Report::ReportLevelFailed(const string &level, const map< string, double > &additionalParams)
+void playscape::Report::ReportLevelFailed(const string &level, const map< string, double > &additionalParams);
 ```
 
 > NOTE: although the level parameter accepts a string it is recommended to use numbers instead of free strings
@@ -59,7 +59,7 @@ Some games make use of a virtual currency system. Currencies can be earned, boug
  * reason (String) • A textual value describing the cause of the failure
  */
  
-void playscape::Report::ReportWalletOperation (WalletOperation::e operation, const string &dealType, const string &transactionID, double amount, const string &currency, const string &source, const string &flow, const string &step, const string &item, WalletResult::e result, const string &reason)
+void playscape::Report::ReportWalletOperation (WalletOperation::e operation, const string &dealType, const string &transactionID, double amount, const string &currency, const string &source, const string &flow, const string &step, const string &item, WalletResult::e result, const string &reason);
 ```
 
 [Back to top](#top)
@@ -94,14 +94,14 @@ The Report class support the reporting of custom flows, by which you can describ
  * type The flow id
  * stepNameToId The step Name To Id.
  */
-void playscape::Report::RegisterFlow(const string &type, const map< string, int32_t > &stepNameToId)
+void playscape::Report::RegisterFlow(const string &type, const map< string, int32_t > &stepNameToId);
 
 /**
  * Starts registered custom flow
  * type The flow id
  * return a FlowInstance instance later passed to reportFlowStep
  */
-FlowInstance playscape::Report::StartNewFlow(const string &type)
+FlowInstance playscape::Report::StartNewFlow(const string &type);
 
 /**
  * Reports a step in an instance of a flow
@@ -110,7 +110,7 @@ FlowInstance playscape::Report::StartNewFlow(const string &type)
  * stepStatus The step status
  * details map with additional parameters
  */
-void playscape::Report::ReportFlowStep(const FlowInstance &flow, const string &stepName, const string &stepStatus, const map< string, double > &details)
+void playscape::Report::ReportFlowStep(const FlowInstance &flow, const string &stepName, const string &stepStatus, const map< string, double > &details);
 ```
 For instance, let us consider an RPG game that has the following quests, in the following order:
 
@@ -170,9 +170,9 @@ Custom variables are special key-value pairs which once set, are reported with e
 To access custom variables use the methods below
 
 ```cpp
-void playscape::Report::setCustomVariable(const string &key, const string &value)
+void playscape::Report::setCustomVariable(const string &key, const string &value);
 
-const string& playscape::Report::getCustomVariable(const string &key)	
+const string& playscape::Report::getCustomVariable(const string &key);
 ```
 
 The code example below shows you how this is done
