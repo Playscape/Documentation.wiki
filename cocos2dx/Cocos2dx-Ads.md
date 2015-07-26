@@ -42,13 +42,13 @@ To display an interstitial use the following methods of the **Interstitials** cl
 * kind - The type of interstitial (Overlay, Non-Overlay or Both)
 * placement - Extra text added with the analytic report of each event related to this ad to identify it, can be null.
 */
-static void playscape::ads::InterstitialsX::display (Kind kind, const string &placement)
+static void playscape::ads::InterstitialsX::display (Kind kind, const string &placement);
 
 /**
 * Sets the interstitial ad event listener
 * listener - listener which will be called on when the state of the interstitial changes
 */
-static void playscape::ads::InterstitialsX::setListener	(InterstitialListener *listener	)	
+static void playscape::ads::InterstitialsX::setListener	(InterstitialListener *listener	);	
 ```
 
 There are two enumerators you should be using when implementing the API:
@@ -134,13 +134,13 @@ The following methods are available for managing video display:
 * kind - The type of interstitial (Overlay, Non-Overlay or Both)
 * placement - Extra text added with the analytic report of each event related to this ad to identify it, can be null.
 */
-static void playscape::ads::VideosX::display(Kind kind, const string &placement)
+static void playscape::ads::VideosX::display(Kind kind, const string &placement);
 
 /**
 * Sets the video ad event listener
 * listener - listener which will be called on when the state of the video ends
 */
-static void playscape::ads::VideosX::setListener(VideoListener *listener)
+static void playscape::ads::VideosX::setListener(VideoListener *listener);
 ```
 
 When using either the **displayVideoAd** or implementing the event listener two enums are used:
@@ -203,18 +203,18 @@ The following methods are available to manage Banner ads display:
 * alignment the banner alignment
 * placement the banner placement
 */
-static void playscape::ads::BannersX::display(BannerAlignment alignment, const string &placement)
+static void playscape::ads::BannersX::display(BannerAlignment alignment, const string &placement);
 
 /**
 * Hides the banner 
 */
-static void playscape::ads::BannersX::hide()	
+static void playscape::ads::BannersX::hide();
 
 
 /** Determine if ad banner is showing
 * returns true if banner is showing, otherwise false
 */
-static bool playscape::ads::BannersX::isBannerShown()	
+static bool playscape::ads::BannersX::isBannerShown();
 ```
 
 Note that you can change the banner’s alignment using the Banners.BannerAlignment enum, this will determine where the banner is placed on the screen. The second argument is sent to Playscape so that the placement of that ad is known and can be analysed.
