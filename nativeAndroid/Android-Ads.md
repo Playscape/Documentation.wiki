@@ -101,7 +101,7 @@ IntersitialAd.getInstance().setAdListener(new InterstitialAdEventListener() {
     }
 });
     
-IntersitialAd.getInstance().displayInterstitialAd (IntersititialAdKind.Both, "main-menu");
+IntersitialAd.getInstance().displayVideoAd (IntersititialAdKind.Both, "main-menu");
 ```
 
 [Back to top](#top)
