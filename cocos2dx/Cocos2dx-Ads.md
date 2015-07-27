@@ -188,6 +188,8 @@ class MyVideoListener : public VideoListener {
 // ...
 
 VideosX::setListener(new MyVideoListener());
+
+VideosX::display(VideosX::Incentivised, "get-more-coins");
 ```
 
 [Back to top](#top)
@@ -239,7 +241,6 @@ BannersX::display(BannersX::topMiddle, "ingame");
 BannersX::hide();
 
 bool isBannerShown = BannersX::isBannerShown();
-Log.d (TAG, "IsBannerShown: + " isBannerShown);
 ```
 
 [Back to top](#top)
