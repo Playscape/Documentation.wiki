@@ -43,23 +43,23 @@ public static void reportLevelFailed(String level, Map<String, Double> additiona
 Some games make use of a virtual currency system. Currencies can be earned, bought (Deposited) or spent (Withdrawn). When such changes are made to the balance of the user's wallet, the following event should be reported. Using this event our system checks the balance of the economy and finds correlation between VC usage and conversions to paying users
 ```Java
 /**
- * Reports of a wallet related operation.
- * @param operation Operation to report (Deposit = 0; Withdraw = 1)
- * @param dealType A textual identifier of the operation type. Example use-cases
-			- Bundle – the currency was spent for purchasing a (discounted) bundle
-			- SingleItem – the currency was spent for purchasing a single item
-			- LevelBonus – the currency was received as an end-of-level bonus
- * @param transactionId The identifier of the transaction as received from the Google play (order ID)
- * @param amount The amount of the currency deposited or withdrawn
- * @param currency Developer defined currency
- * @param source The component that is the cause of the action
- * @param flow The name of the flow associated with the action
- * @param step The flow step name associated with the action
- * @param item The item associated with the action
- * @param result The wallet result (Success = 0, Failed = 1, Cancel = 2)
- * @param reason A textual value describing the cause of the failure
+* Reports of a wallet related operation.
+* @param operation Operation to report (see WalletOperation enum)
+* @param dealType A textual identifier of the operation type. Example use-cases
+    - Bundle – the currency was spent for purchasing a (discounted) bundle
+    - SingleItem – the currency was spent for purchasing a single item
+    - LevelBonus – the currency was received as an end-of-level bonus
+* @param transactionId The identifier of the transaction as received from the Google play (order ID)
+* @param amount The amount of the currency deposited or withdrawn
+* @param currency Developer defined currency
+* @param source The component that is the cause of the action
+* @param flow The name of the flow associated with the action
+* @param step The flow step name associated with the action
+* @param item The item associated with the action
+* @param result The wallet result (see WalletResult enum)
+* @param reason A textual value describing the cause of the failure
  */
-public static void reportWalletOperation(int operation, String dealType, String transactionId, double amount, String currency, String source, String flow, String step, String item, int result, String reason);
+public static void reportWalletOperation(WalletOperation operation, String dealType, String transactionId, double amount, String currency, String source, String flow, String step, String item, WalletResult result, String reason);
 ```
 
 [Back to top](#top)
