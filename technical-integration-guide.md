@@ -4,7 +4,7 @@ What's your poison?
 |---|--- |---|---|
 [<img src="./Images/cocos2dx.png" width="100px"  height="124px">](Cocos2dx-Integration-Guide)| [<img src="./Images/unity3d.png" width="100px"  height="124px">](Unity-Integration-Guide) | [<img src="./Images/android.png" width="100px"  height="124px">](Native-Android-Integration-Guide) | [<img src="./Images/support.png" width="100px"  height="124px">](mailto:support@playscape.com)
 
-<a anchor="Support">
+<a name="Support">
 ## Support
 In case you encounter any issue during the integration process, the fastest way to get your problem addressed is through Stack Overflow:
 
