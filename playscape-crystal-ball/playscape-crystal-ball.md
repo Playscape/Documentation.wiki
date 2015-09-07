@@ -5,7 +5,7 @@ Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution consist
 1. **Compare** – enabling developers to compare their KPIs against real benchmarks from relevant titles
 1. **Improve** – an automated insights system that identifies opportunities to increase LTV on the product level (in contrary to standard CRM systems)
 
-<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/Images/lom.png"</img>
+<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/images/lom.png"</img>
 
 ## How does it work
 
