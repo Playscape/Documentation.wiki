@@ -1,5 +1,11 @@
+## Introduction
+
 Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution helping developers to profit more from every user. In contrary to many data-mining tools, Crystal-Ball is focused on providing answers and best-practices, rather on assisting in asking questions
 
+## The LOM Model
+
+LTV optimization relies on a methodical process. This process, is tightly integrated into product as displayed in the figure below:
+ 
 |   |   |                        
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/images/lom.png" width="300px" height="300px"></img> | |
