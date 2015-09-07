@@ -4,7 +4,7 @@ Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution, helpin
 
 ## The LOM model
 
-LTV Optimization Management (LOM) relies on a methodical process. This process, is tightly integrated into the product as displayed in the figure below:
+LTV Optimization Management (LOM) relies on a methodical process. This process is tightly integrated into the product as displayed in the figure below:
  
 |   |   |                        
 |---|---|
