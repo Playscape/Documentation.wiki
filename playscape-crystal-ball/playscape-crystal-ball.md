@@ -14,17 +14,17 @@ LTV optimization relies on a methodical process. This process, is tightly integr
 ## How does it work
 
 1. First, Crytal-Ball collects data from multiple data sources (apps, app-stores, 3rd party services and ad networks)
-1. That data is enriched with additional user-data, collected from 3rd-parties services
- 1. Data in then processed Playscape’s data warehouse into business specific data-sets
- 1. Machine learning is then used to extract patterns and benchmarks
+1. That data is enriched with information collected from 3rd-parties services.
+ 1. Data in then processed Playscape’s data warehouse into business specific data-sets.
+ 1. Machine learning is then used to extract patterns and benchmarks.
  1. Alerts are triggered on interesting events such as:
   1. Anomalies
   1. Outliers
   1. Correlations
   1. Trends
-1. These alerts are enriched with our proprietary knowledge base, your game’s historical data and data from other games - turning alerts into Insights in human language
-1. Insights are exposed through our reporting system – in a clear and visual way
-1. We also provide you the full context of the Insight (Root cause analysis) and a recommended action
+1. These alerts are analyzed together with our proprietary knowledge base, your game’s historical data and data from other games - turning alerts into Insights in human language.
+1. Insights are exposed through our reporting system – in a clear and visual way.
+1. Crystal-Ball also provides you the with full context of the insight (root cause analysis) and a recommended action.
 
 ## How do I start?
 
