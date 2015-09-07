@@ -37,6 +37,6 @@ LTV Optimization Management (LOM) relies on a methodical process, tightly integr
 <a name="howtostart" />
 ## How do I start?
 
-Crystal-Ball is currently in closed Beta and only available for invited partners. If you are not a part of the Beta group, you can apply for the service through support@playscape.com. <br></br>
+Crystal-Ball is currently in closed Beta and only available to selected partners. If you are not a part of the Beta group, you can apply for the service through support@playscape.com. <br></br>
 
 If you have been invited and have an active account please proceed to the [**integration guide**](technical-integration-guide)
