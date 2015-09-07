@@ -34,10 +34,12 @@ The plugin supports both Android and iOS. However, Playscape Exchange, is only s
 
 Based on the service you are using, the following services should be integrated:
 
-| Feature | PlayScape Exchange | PlayScape Publishing |
-|---|---|---|
+| Feature | Exchange | Publishing | Crystal-Ball|
+|---|---|---|---|
 |[PlayScape Exchange](Cocos2dx-playscape-exchange)| <img src="./Images/must.png" height="15px" width="45px"/> | <img src="./Images/must.png" height="15px" width="45px"/> |
 |[Analytics](Cocos2dx-Analytics)| <img src="./Images/optional.png" width="80px" height="15px"/>| <img src="./Images/must.png" height="15px" width="45px"/> |
 |[Ad Management](Cocos2dx-Ads)| <img src="./Images/optional.png" width="80px" height="15px"/> | <img src="./Images/must.png" height="15px" width="45px"/> | 
+|[PlayScape Exchange](Cocos2dx-playscape-exchange)| <img src="./Images/must.png" height="15px" width="45px"/> | <img src="./Images/must.png" height="15px" width="45px"/> |
+
 
 [Back to top](#top)
