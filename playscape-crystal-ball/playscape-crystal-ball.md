@@ -29,7 +29,7 @@ LTV Optimization Management (LOM) relies on a methodical process, tightly integr
   1. Correlations
   1. Trends
 1. These alerts are analyzed together with our proprietary knowledge base, your game’s historical data and data from other games - turning alerts into Insights in human language.
-1. Insights are exposed through our reporting system – in a clear and visual way.
+1. Insights are exposed through our reporting system – in a clear, visual way.
 1. Crystal-Ball also provides you the with full context of the insight (root cause analysis) and a recommended action.
 
 <img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/images/insights.png"/>
