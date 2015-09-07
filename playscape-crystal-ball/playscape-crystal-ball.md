@@ -17,7 +17,7 @@ LTV Optimization Management (LOM) relies on a methodical process, tightly integr
 ## How does it work
 
 1. First, Crytal-Ball collects data from multiple data sources (apps, app-stores, 3rd party services and ad networks)
-1. That data is enriched with information collected from 3rd-parties services.
+1. That data is enriched with information collected from 3rd-party services.
 1. Data is then processed in Playscape’s data warehouse into business specific data-sets.
 1. Every business KPI can be compared against a relevant benchmark.
  1. A benchmark is selected based on the game's category and attributes.
