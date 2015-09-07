@@ -9,4 +9,4 @@ Use this wiki to easily tap into:
 
 **Playscape Publishing** | **Playscape Exchange** | **Playscape Crystal-Ball** |
 |--- | --- |--- |
-[<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-publishing.png" width="205px"  height="205px">](playscape-publishing)</img> | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-exchange.png" width="205px"  height="205px">](playscape-exchange)</img> | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-crystal-ball.png" width="205px"  height="205px">](playscape-exchange)</img>|
+[<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-publishing.png" width="180px"  height="180px">](playscape-publishing)</img> | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-exchange.png" width="180px"  height="180px">](playscape-exchange)</img> | [<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/Images/playscape-crystal-ball.png" width="180px"  height="180px">](playscape-exchange)</img>|
