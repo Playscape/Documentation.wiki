@@ -1,16 +1,19 @@
+<a name="top" />
 ## Introduction
 
 Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution, helping developers to profit more from every user. In contrary to many data-mining tools, Crystal-Ball is focused on providing answers and best-practices, rather on assisting in asking questions.
 
+<a name="lom" />
 ## The LOM model
 
-LTV optimization relies on a methodical process. This process, is tightly integrated into the product as displayed in the figure below:
+LTV Optimization Management (LOM) relies on a methodical process. This process is tightly integrated into the product as displayed in the figure below:
  
 |   |   |                        
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/images/lom.png" width="300px" height="300px"></img> | |
 |- **Launch** – Manage an LTV driven operation with clear goals and focus<br></br> - **Prediction** – Predict LTV based on historical performance<br></br> - **Compare** – Compare your KPIs against competitors<br></br> - **Improve** – Improve your product based on automatic data-driven insights | |
 
+<a name="howitworks" />
 ## How does it work
 
 1. First, Crytal-Ball collects data from multiple data sources (apps, app-stores, 3rd party services and ad networks)
@@ -31,6 +34,7 @@ LTV optimization relies on a methodical process. This process, is tightly integr
 
 <img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/images/insights.png"/>
 
+<a name="howtostart" />
 ## How do I start?
 
 Crystal-Ball is currently in closed Beta and only available for invited partners. If you are not a part of the Beta group, you can apply for the service through support@playscape.com. <br></br>
