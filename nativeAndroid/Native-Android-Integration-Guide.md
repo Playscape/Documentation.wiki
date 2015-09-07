@@ -26,11 +26,11 @@ To setup your environment for Android please follow the [**Native Android projec
 
 Based on the service you are using, the following services should be integrated:
 
-| Feature | PlayScape Exchange | PlayScape Publishing |
-|---|---|---|
-|[PlayScape Exchange](Android-playscape-exchange)| <img src="./Images/must.png" height="15px" width="45px"/> | <img src="./Images/must.png" height="15px" width="45px"/> |
-|[Analytics](Android-Analytics)| <img src="./Images/optional.png" width="80px" height="15px"/>| <img src="./Images/must.png" height="15px" width="45px"/> |
-|[Ad Management](Android-Ads)| <img src="./Images/optional.png" width="80px" height="15px"/> | <img src="./Images/must.png" height="15px" width="45px"/> | 
+| Feature | Exchange | Publishing | Crystal-Ball |
+|---|---|---|---|
+| [PlayScape Exchange](Cocos2dx-playscape-exchange) | <img src="./Images/must.png" height="15px" width="45px"/> | <img src="./Images/must.png" height="15px" width="45px"/> | <img src="./Images/optional.png" height="15px" width="80px"/> |
+|[Analytics](Cocos2dx-Analytics) | <img src="./Images/optional.png" width="80px" height="15px"/>| <img src="./Images/must.png" height="15px" width="45px"/> | <img src="./Images/must.png" height="15px" width="45px"/> |
+|[Ad Management](Cocos2dx-Ads)| <img src="./Images/optional.png" width="80px" height="15px"/> | <img src="./Images/must.png" height="15px" width="45px"/> | <img src="./Images/optional.png" height="15px" width="80px"/> |
 
 [Back to top](#top)
 
