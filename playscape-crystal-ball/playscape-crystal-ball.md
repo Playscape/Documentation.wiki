@@ -1,11 +1,8 @@
-Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution consisting of, helping developers to profit more from every user. It consists of the following services:
+Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution consisting of, helping developers to profit more from every user.
 
-1. **Launch** – assisting developers to manage an LTV driven operation using advanced cohorts
-1. **Prediction** – utilizing predictive LTV analysis with the right segmentation applied (as we discussed, this is extremely relevant for Android, but also for iOS)
-1. **Compare** – enabling developers to compare their KPIs against real benchmarks from relevant titles
-1. **Improve** – an automated insights system that identifies opportunities to increase LTV on the product level (in contrary to standard CRM systems)
-
-<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/images/lom.png" width="300px" height="300px"></img>
+|   |   |                        
+|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/images/lom.png" width="300px" height="300px"></img> | - **Launch** – assisting developers to manage an LTV driven operation<br></br> - **Prediction** – LTV is predictive accurately and fast<br></br> - **Compare** – enabling developers to compare their KPIs against competitors<br></br> - **Improve** – an automated insights system for improving LTV |
 
 ## How does it work
 
