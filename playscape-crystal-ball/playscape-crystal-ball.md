@@ -9,7 +9,7 @@ LTV optimization relies on a methodical process. This process, is tightly integr
 |   |   |                        
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/images/lom.png" width="300px" height="300px"></img> | |
-|- **Launch** – assisting developers to manage an LTV driven operation<br></br> - **Prediction** – LTV is predictive accurately and fast<br></br> - **Compare** – enabling developers to compare their KPIs against competitors<br></br> - **Improve** – Improve your product based on automatic data-driven insights | |
+|- **Launch** – assisting developers to manage an LTV driven operation<br></br> - **Prediction** – LTV is predicted accurately and quicly<br></br> - **Compare** – enabling developers to compare their KPIs against competitors<br></br> - **Improve** – Improve your product based on automatic data-driven insights | |
 
 ## How does it work
 
