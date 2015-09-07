@@ -1,4 +1,5 @@
 Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution consisting of, helping developers to profit more from every user. It consists of the following services:
+
 1. **Launch** – assisting developers to manage an LTV driven operation using advanced cohorts
 1. **Prediction** – utilizing predictive LTV analysis with the right segmentation applied (as we discussed, this is extremely relevant for Android, but also for iOS)
 1. **Compare** – enabling developers to compare their KPIs against real benchmarks from relevant titles
