@@ -1,9 +1,9 @@
-Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution consisting of, helping developers to profit more from every user.
+Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution helping developers to profit more from every user. In contrary to many data-mining tools, Crystal-Ball is focused on providing answers and best-practices, rather on assisting in asking questions
 
 |   |   |                        
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/images/lom.png" width="300px" height="300px"></img> | |
-|- **Launch** – assisting developers to manage an LTV driven operation<br></br> - **Prediction** – LTV is predictive accurately and fast<br></br> - **Compare** – enabling developers to compare their KPIs against competitors<br></br> - **Improve** – an automated insights system for improving LTV | |
+|- **Launch** – assisting developers to manage an LTV driven operation<br></br> - **Prediction** – LTV is predictive accurately and fast<br></br> - **Compare** – enabling developers to compare their KPIs against competitors<br></br> - **Improve** – Improve your product based on automatic data-driven insights | |
 
 ## How does it work
 
