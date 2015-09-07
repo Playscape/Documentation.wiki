@@ -33,6 +33,6 @@ LTV optimization relies on a methodical process. This process, is tightly integr
 
 ## How do I start?
 
-Crystal-Ball is currently in closed Beta and only available for invited partners only. If you are not a part of the Beta group, you can apply for the services through support@playscape.com. <br></br>
+Crystal-Ball is currently in closed Beta and only available for invited partners. If you are not a part of the Beta group, you can apply for the service through support@playscape.com. <br></br>
 
-If you are and have an active account please proceed to the [**integration guide**](technical-integration-guide)
+If you have been invited and have an active account please proceed to the [**integration guide**](technical-integration-guide)
