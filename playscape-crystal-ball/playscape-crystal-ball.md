@@ -1,10 +1,10 @@
 ## Introduction
 
-Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution helping developers to profit more from every user. In contrary to many data-mining tools, Crystal-Ball is focused on providing answers and best-practices, rather on assisting in asking questions
+Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution, helping developers to profit more from every user. In contrary to many data-mining tools, Crystal-Ball is focused on providing answers and best-practices, rather on assisting in asking questions.
 
 ## The LOM model
 
-LTV optimization relies on a methodical process. This process, is tightly integrated into product as displayed in the figure below:
+LTV optimization relies on a methodical process. This process, is tightly integrated into the product as displayed in the figure below:
  
 |   |   |                        
 |---|---|
