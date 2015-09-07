@@ -2,11 +2,11 @@
 
 [**Playscape Crystal-Ball**](playscape-crystal-ball)
 
-[**LOM Model**](playscape-crystal-ball#lom)
+[**The LOM Model**](playscape-crystal-ball#lom)
 
-[**How does it work**](playscape-crystal-ball#howitworks)
+[**How Does It Work**](playscape-crystal-ball#howitworks)
 
-[**How do I start?**](playscape-crystal-ball#howitworks)
+[**How Do I Start?**](playscape-crystal-ball#howtostart)
 
 [**Integration Guide**](technical-integration-guide)
 
