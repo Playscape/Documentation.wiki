@@ -1,0 +1,28 @@
+Crystal-Ball provides a full LTV (Life-Time-Value) optimization solution consisting of, helping developers to profit more from every user. It consists of the following services:
+1. **Launch** – assisting developers to manage an LTV driven operation using advanced cohorts
+1. **Prediction** – utilizing predictive LTV analysis with the right segmentation applied (as we discussed, this is extremely relevant for Android, but also for iOS)
+1. **Compare** – enabling developers to compare their KPIs against real benchmarks from relevant titles
+1. **Improve** – an automated insights system that identifies opportunities to increase LTV on the product level (in contrary to standard CRM systems)
+
+<img src="https://raw.githubusercontent.com/wiki/Playscape/Documentation/playscape-crystal-ball/Images/lom.png"</img>
+
+## How does it work
+
+1. First, Crytal-Ball collects data from multiple data sources (apps, app-stores, 3rd party services and ad networks)
+1. That data is enriched with additional user-data, collected from 3rd-parties services
+ 1. Data in then processed Playscape’s data warehouse into business specific data-sets
+ 1. Machine learning is then used to extract patterns and benchmarks
+ 1. Alerts are triggered on interesting events such as:
+  1. Anomalies
+  1. Outliers
+  1. Correlations
+  1. Trends
+1. These alerts are enriched with our proprietary knowledge base, your game’s historical data and data from other games - turning alerts into Insights in human language
+1. Insights are exposed through our reporting system – in a clear and visual way
+1. We also provide you the full context of the Insight (Root cause analysis) and a recommended action
+
+## How do I start?
+
+Crystal-Ball is currently in closed Beta and only available for invited partners only. 
+If you are not a part of the Beta group, you can apply for the services through support@playscape.com.
+If you are and have an active account please proceed to the [**integration guide**](technical-integration-guide)
