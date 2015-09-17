@@ -46,6 +46,7 @@ If you haven't done so before, it is required to integrate the Google Play Servi
 |----|---|
 | API-Key | The API key identifies your title in Playscape's backend. You can retrieve the API Key from Playscape's dashboards. |
 | EnableAdsSystem| checkbox is used to activate the mediation system. Do not turn this off unless your 100% sure of what you're doing |
+| Include Architecture| checkbox is used to include/exclude armeabi architecture. Do not turn this off unless your 100% sure of what you're doing |
 <br></br>
  The API Key is created when you configure your application in the [Playscape Exchange](http://exchange.playscape.com). To get your API key click on the Apps tab After logging in, Your the API Key is displayed in the game list under the appropriate column:
 <br></br>
