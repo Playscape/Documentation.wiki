@@ -1,9 +1,10 @@
 This version introduces the following features:<br></br>
 
 ##1.14 (10/09/2015)
-Unity version: 1.14.160
-Cocos2dx version: 1.14.123
-Native Android version: 1.14.104
+Unity version: 1.14.160<br>
+Cocos2dx version: 1.14.123<br>
+Native Android version: 1.14.104<br>
+
 
 * Added Rate API support in android native SDK.
 * Fixed a corrupted unity package that crashes app that are integrated with SDK.
