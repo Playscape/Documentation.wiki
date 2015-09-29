@@ -1,5 +1,18 @@
 This version introduces the following features:<br></br>
 
+##1.14 (10/09/2015)
+Unity version: 1.14.160
+Cocos2dx version: 1.14.123
+Native Android version: 1.14.104
+
+* ** Added Rate API support in android native SDK.
+* ** Fixed a corrupted unity package that crashes app that are integrated with SDK.
+* ** Fixed issue with no reporting of In App Purchases.
+* ** Fix issues for google play sign in
+* ** Fixed Issue with signing APKs on various device versions.
+* ** Fixed report flow APIs in android native SDK.
+* ** Fixed issue with setting api key during build in android native SDK.
+
 ##1.11 (07/07/2015)
 * **Support for Unity 5** - This version fixes issues that were found when integrating the publishing with Unity 5.
 * **Support for Native Android** - We added support for integration of the publishing kit using Native Android. Up until now the publishing kit support only cocos2dx and unity.
