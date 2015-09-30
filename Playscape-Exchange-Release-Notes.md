@@ -2,7 +2,7 @@ This version introduces the following features:<br></br>
 
 ##1.15 (30/09/2015)
 Unity Version: 1.15.181<br>
-Cocos Version: 1.15.153<br>
+Cocos2dx Version: 1.15.153<br>
 Native-Android Version:1.15.129
 
 The following issues were fixed in version 1.15:
