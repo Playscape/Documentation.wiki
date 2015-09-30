@@ -1,5 +1,16 @@
 This version introduces the following features:<br></br>
 
+##1.15 (30/09/2015)
+Unity Version: 1.15.181<br>
+Cocos Version: 1.15.153<br>
+Native-Android Version:1.15.129
+
+The following issues were fixed in version 1.15:
+* Corrupted messages were sent for level progression API
+* Typos in Ads related classes (BannerAd, IntersitialAd, VideoAd) that affected usage of getInstance method.
+* Recognizing launch activity in activities hierarchy (in case when launcher activity extends another users activity)
+* Show Catalog method throws an exception
+
 ##1.14 (10/09/2015)
 Unity version: 1.14.160<br>
 Cocos2dx version: 1.14.123<br>
