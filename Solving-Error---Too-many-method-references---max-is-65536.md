@@ -13,8 +13,12 @@ In order to solve this we recommend stripping down google play services JAR that
     1. ads
     2. analytics
     3. common
-    4. gcm
-    5. location
+    4. appstate
+    5. cast
+    6. dynamic
+    7. internal
+    8. gcm
+    9. location
 1. In case you are already aware you require other libraries from Google play services JAR mark them as true in strip.conf.
 1. Run the script strip.sh. Verify that a new JAR was created in the same folder with the word STRIPPED as a suffix.
 1. Replace Google play services JAR in your application folder with the stripped version.
