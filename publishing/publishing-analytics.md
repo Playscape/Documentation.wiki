@@ -49,4 +49,73 @@ Whenever a deposit or withdraw takes place, a “Wallet” event should be repor
 |dealType|Used for analyzing special offers, campaigns, etc.<br></br> e.g.: "Bundle" – player purchased a (discounted) bundle, "SingleItem" - player purchased a single item, "LevelBonus" – the currency was received as an end-of-level bonus, etc.|No|
 |flow|The name of the flow associated with the Deposit or withdraw|No|
 
+####Examples:
+Player starts playing and gets 500 coins starters bonus for completing the tutorial
+```sql
+  * Operation=”Deposit”
+  * transactionID
+  * Amount =”500”
+  * Currency= “Coins”
+  * Item = “Coins”
+  * Result = “Success”
+  * reason = ""
+  * Source = “tutorial completed”
+  * dealType = “Starter bonus”
+  * flow = ""
+```
+
+Player finishes level 1 and gains 50 coins level bonus, and 32 diamonds that he collected while playing. Note, 
+there are 2 different deposit events
+```sql
+--First event - coin deposit***
+    * Operation=”Deposit”
+    * transactionID
+    * Amount =”50”
+    * Currency= “Coins”
+    * Item = “Level Bonus”
+    * Result = “Success”
+    * reason = ""                               --either use null or an empty string
+    * Source = “Level Completed”
+    * dealType = ""
+    * flow = ""
+
+--First event - diamond deposit***
+    * Operation=”Deposit”
+    * transactionID
+    * Amount =32
+    * Currency= “Diamonds”
+    * Item = “Diamonds collected”
+    * Result = “Success”
+    * reason = ""                                
+    * Source = “Level Completed”
+    * dealType = ""
+    * flow = ""
+```
+Player buys “car upgrade” in the in-store shop (garage) using 1000 coins
+```sql
+    * Operation=”Withdraw”
+    * transactionID
+    * Amount =1000
+    * Currency= “Coins”
+    * Item = Car Upgrade
+    * Result = “Success”
+    * reason = ""
+    * Source = Garage
+    * dealType = ""
+    * flow = ""
+```
+Player purchases “mountain of coins” (100K coins) in the google play store.
+```sql
+    * Operation=”Deposit”
+    * transactionID = 123456789.987654321 (google transaction Order ID)
+    * Amount =100000
+    * Currency= “Coins”
+    * Item = mountain of coins
+    * Result = “Success”
+    * reason
+    * Source = IAP_Store
+    * dealType = 
+    * flow
+```
+
  
