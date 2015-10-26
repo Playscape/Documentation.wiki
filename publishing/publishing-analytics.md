@@ -21,6 +21,21 @@ During the soft-launch process we analyze the core aspects of the game and answe
 
 Answering those questions requires getting a lot of data and analyzing it into useful information. The Publishing Kit contains an analtyics sub-system used for collecting various types of events and sending them to Playscape's data warehouse where events are then processed. Many events are covered by the publishing kit and gathered automatically without any manual coding. The following events, are currently collected manually and you will need to integrate them by yourself (if some of them are related to features that do not exist in your game, please ignore them):
 
-1. Level events – used to analyse user progression throughout the game. They are used to measure you users learning curve and onboarding process
-1. Wallet events – used to understand and optimize the virtual economy of your title, in cases where a virtual currency system is used.
+1. Level events – used to analyse user progression throughout the game. They are used to measure you users learning curve and onboarding process. 
+1. Wallet events – used to understand and optimize the virtual economy of your title, in cases where a virtual currency system is used. Please see [the detailed description](#wallet-detailed)
 1. Rate us – used to understand and optimize the "rate-us" dialog
+
+<a name="wallet-detailed"/>
+#Wallet Event - In Depth
+Many free2play games are designed with a virtual economy system. Often, that virtual economy is the centric driver for in-app monetization. Such economies are usually using one or more virtual currencies as the basis for trade.<br></br>
+A player can earn, spend, and purchase those currencies as an integral part of the game-play. In order to monetize users effectively, the game economy has to be balanced. Crystal Ball wallet tracking helps you to balance your in-game economy by analyzing the relationship between earning, buying and using resources.<br></br>
+
+Every user in your game owns a wallet (even if you haven’t thought about it that way) holding one or more currency types. The balance of the wallet increases when a player gains virtual currency (e.g. by collecting items, receiving bonuses, buying it with real money etc.); this action is addressed as Deposit. The balance of the wallet decreases, when currency is uses or loses currency (e.g. a user buys upgrades, gets robbed, etc.); this action is addressed as Withdraw.<br></br>
+
+By tracking the deposits and withdraws events, our system analyzes the games virtual economy and automatically provides you with optimization insights. This is how it’s done:
+Whenever a deposit or withdraw takes place, a “Wallet” event should be reported with the following attributes
+
+
+|Attribute | Description | Mandatory |
+|----------|---|---|
+| Operation | Indicates whether the wallet balance was increased or decreased| Yes| 
