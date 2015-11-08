@@ -1,5 +1,16 @@
 This version introduces the following features:<br></br>
 
+##1.16 (8/11/2015)
+Unity Version: 1.16.248<br>
+Cocos2dx Version: 1.16.216<br>
+Native-Android Version:1.16.195
+
+The following issues were fixed in version 1.16:
+* Facebook events are not sent.
+* When compiling the app in debug mode the apk is not signed with correct keystore.
+* Fix for NativeActivity without layout xml file.
+* Fixed issue of crash in native android application on specific devices.
+
 ##1.15 (30/09/2015)
 Unity Version: 1.15.181<br>
 Cocos2dx Version: 1.15.153<br>
