@@ -6,7 +6,7 @@ Cocos2dx Version: 1.16.216<br>
 Native-Android Version:1.16.195
 
 The following issues were fixed in version 1.16:
-* Facebook events are not sent.
+* Facebook app analytics events are not sent.
 * When compiling the app in debug mode the apk is not signed with correct keystore.
 * Fix for NativeActivity without layout xml file.
 * Fixed issue of crash in native android application on specific devices.
