@@ -1,8 +1,8 @@
 <a name="top" />
 
-**Latest version: 1.16**
+**Latest version: 1.17**
 <br></br>
-**Supported Versions: Unity 4.3-5.0**
+**Supported Versions: Unity 4.3-5.X**
 <br></br>
 ## Intro
 |   |   |                        
