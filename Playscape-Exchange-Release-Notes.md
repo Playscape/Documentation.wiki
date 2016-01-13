@@ -6,12 +6,13 @@ Cocos2dx Version: 1.17.361<br>
 Native-Android Version:1.17.318
 
 The following new features were added in this version:
-# Automatic instrumentation of the Facebook events (login, logout, share, submit score, send/receive request)
-# Added support for Android 6. Playscape SDK no longer requires dangerous permissions.
-# Added ability to disable Playscape exchange and reduce executable size.
-# Updated interface of display interstitial (removed parameter kind from original interface)
-# Improved interface for custom events. A dictionary is now available to submit extra details for a custom event.
-# Fixed unity 5.X bug - Compiler doesn't find the Playscape.Editor library.
+
+* Automatic instrumentation of the Facebook events (login, logout, share, submit score, send/receive request)
+* Added support for Android 6. Playscape SDK no longer requires dangerous permissions.
+* Added ability to disable Playscape exchange and reduce executable size.
+* Updated interface of display interstitial (removed parameter kind from original interface)
+* Improved interface for custom events. A dictionary is now available to submit extra details for a custom event.
+* Fixed unity 5.X bug - Compiler doesn't find the Playscape.Editor library.
 
 ##1.16 (8/11/2015)
 Unity Version: 1.16.248<br>
