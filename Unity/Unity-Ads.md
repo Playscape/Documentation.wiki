@@ -36,9 +36,8 @@ To display an interstitial use the following methods of the **Interstitials** cl
 /// <summary>
 /// Displays the an interstitial ad
 /// </summary>
-/// <param name="kind">The type of interstitial (Overlay, Non-Overlay or Both)</param>
 /// <param name="placement">Extra text added with the analytic report of each event related to this ad to indetify it, can be null.</param>
-public void Display(Kind kind, string placement);
+public void Display(string placement);
 
 /// <summary>
 /// Occurs when an interstitial ad is shown on the screen.
@@ -109,7 +108,7 @@ Interstitials.Instance.OnDisplayEnded += (state, kind) =>
     GUI.enabled = true;
 };
 
-Interstitials.Instance.Display (Interstitials.Kind.Both, "main-menu");
+Interstitials.Instance.Display ("main-menu");
 ```
 
 > IMPORTANT NOTE - For **overlay** interstitials to be closed upon back button (Android only)
