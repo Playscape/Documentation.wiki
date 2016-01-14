@@ -51,7 +51,9 @@ right click [[Your_Project]], go to Properties, choose Android from the left pan
         android:normalScreens="true"
         android:smallScreens="true" />
 ```
-into [[Your_Project_Root]]/proj.android/ManifestTemplate.xml outside of 'application' tag, and save the file.
+into [[Your_Project_Root]]/proj.android/AndroidManifest.xml outside of 'application' tag, and save the file.
+
+_Notice: PlayScape SDK is merging AndroidManifest files during the build process. Check if in your AndroidManifest exists some duplicated data with PlayscapePubkitCocos2D-X/proj.android/ManifestTemplate/TemplateAndroidManifest.xml. (for instance, com.google.android.gms.ads.AdActivity). If something exists - please, remove it._
  
 1. Configure the build
   1. Copy PlayscapePubkitCocos2D-X/build/custom_rules.xml to your project home. Merge the custom_rules.xml file with your own file.
