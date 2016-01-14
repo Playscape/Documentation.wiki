@@ -201,9 +201,13 @@ Report.setCustomVariable("Souls",null);
 Sometimes you need to report a simple non-flow status report upon a certain event. Report has the ReportEvent method for that purpose which accepts free text:
 
 ```Java
-Report.reportEvent("EventName=ReachedCheckPoint/MonstersAvoided=100/MonstersKilled=200");
+Map<String, String> eventAttrs = new HashMap<String, String>();
+eventAttrs.put("xp", "100");
+eventAttrs.put("gold", "1569");
+eventAttrs.put("MonstersAvoided", "100");
+eventAttrs.put("MonstersKilled", "200");
+      
+Report.reportEvent("ReachedCheckPoint", eventAttrs);
 ```
-
-> NOTE: Although the method accepts a free string we recommend using a key-value schema that is easy to parse
 
 [Back to top](#top)
