@@ -39,10 +39,9 @@ To display an interstitial use the following methods of the **Interstitials** cl
 ```cpp
 /** 
 * Displays the an interstitial ad
-* kind - The type of interstitial (Overlay, Non-Overlay or Both)
 * placement - Extra text added with the analytic report of each event related to this ad to identify it, can be null.
 */
-static void playscape::ads::InterstitialsX::display (Kind kind, const string &placement);
+static void playscape::ads::InterstitialsX::display (const string &placement);
 
 /**
 * Sets the interstitial ad event listener
@@ -113,7 +112,7 @@ public:
 // ...
 InterstitialsX::setListener(new MyInterstitialListener());
     
-InterstitialsX::display(InterstitialsX::NonOverlay, "main-menu");
+InterstitialsX::display("main-menu");
 ```
 
 [Back to top](#top)
