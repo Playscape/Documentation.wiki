@@ -198,9 +198,13 @@ Report::getInstance().removeCustomVariable ("Souls");
 Sometimes you need to report a simple non-flow status report upon a certain event. Report has the ReportEvent method for that purpose which accepts free text:
 
 ```cpp
-Report::getInstance().ReportEvent("ReachedCheckPoint/MonstersAvoided=100/MonstersKilled=200");
+std::map<string, string> eventAttrs;
+eventAttrs["xp"] = "100";
+eventAttrs["gold"] = "1569";
+eventAttrs["MonstersAvoided"] = "100";
+eventAttrs["MonstersKilled"] = "200";
+	
+Report::getInstance().ReportEvent("ReachedCheckPoint", eventAttrs);
 ```
-
-> NOTE: Although the method accepts a free string we recommend using a key-value schema that is easy to parse
 
 [Back to top](#top)
