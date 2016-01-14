@@ -35,10 +35,9 @@ To display an interstitial use the following methods of the **Interstitials** cl
 ```Java
 /** 
 * Displays the an interstitial ad
-* @param kind The type of interstitial (Overlay, Non-Overlay or Both)
 * @param Extra text added with the analytic report of each event related to this ad to indetify it, can be null.
 */
-public void displayInterstitialAd(IntersititialAdKind kind, String placement);
+public void displayInterstitialAd(String placement);
 
 /**
 * Sets the interstitial ad event listener
