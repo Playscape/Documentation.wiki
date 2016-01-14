@@ -52,8 +52,16 @@ right click [[Your_Project]], go to Properties, choose Android from the left pan
 ##Step 3, Configure the project
 
 1. Configure the manifest
-  1. Copy PlayscapePubkitAndroid/ManifestTemplate/TemplateManifestTemplate.xml into [[Your_Project_Root]] and rename it to AndroidManifest.xml
-  1. Edit the manifest you just copied and replace all instances of PACKAGE_NAME with the name of the package of the game, e.g in our case com.playscape.publishingkit.
+  1. Copy these lines:
+```C#
+<supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:smallScreens="true" />
+```
+from PlayscapePubkitAndroid/ManifestTemplate/TemplateManifestTemplate.xml into [[Your_Project_Root]]/ManifestTemplate.xml and save the file
+
 1. Configure the build
   1. Copy PlayscapePubkitAndroid/build/custom_rules.xml to your project home. Merge the custom_rules.xml file with your own file.
   1. Open on ./[[Your_Project_Root]]/ant.properties file and add the following keys:
