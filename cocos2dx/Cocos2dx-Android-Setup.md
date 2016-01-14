@@ -51,7 +51,7 @@ right click [[Your_Project]], go to Properties, choose Android from the left pan
         android:normalScreens="true"
         android:smallScreens="true" />
 ```
-into [[Your_Project_Root]]/proj.android/ManifestTemplate.xml outside of <application> tag, and save the file.
+into [[Your_Project_Root]]/proj.android/ManifestTemplate.xml outside of 'application' tag, and save the file.
  
 1. Configure the build
   1. Copy PlayscapePubkitCocos2D-X/build/custom_rules.xml to your project home. Merge the custom_rules.xml file with your own file.
