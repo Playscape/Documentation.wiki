@@ -184,9 +184,13 @@ Report.Instance.CustomVariables["Souls"] = null;
 Sometimes you need to report a simple non-flow status report upon a certain event. Report has the ReportEvent method for that purpose which accepts free text:
 
 ```C#
-Report.Instance.ReportEvent("EventName=ReachedCheckPoint/MonstersAvoided=100/MonstersKilled=200");
-```
+Dictionary<string, string> eventAttrs = new Dictionary<string, string>();
+eventAttrs["xp"] = "100";
+eventAttrs["gold"] = "1569"; 
+eventAttrs["MonstersAvoided"] = 100;
+eventAttrs["MonstersKilled"] = 200;
 
-> NOTE: Although the method accepts a free string we recommend using a key-value schema that is easy to parse
+Report.Instance.ReportEvent("ReachedCheckPoint", eventAttrs);
+```
 
 [Back to top](#top)
