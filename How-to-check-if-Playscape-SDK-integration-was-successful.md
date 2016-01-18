@@ -1,5 +1,5 @@
 After you’ve integrated Playscape SDK you can check if it’s working. For this you should:
-- build your game in debug mode
+- build your game in **debug** mode
 - launch your game 
 - call the report event
 In logcat you should be able to see:
