@@ -19,6 +19,12 @@ In order to add the Publishing Kit to your game please follow the following step
  * /Assets/Plugins/Android/PlayscapeManifestFragments
  * /Assets/Plugins/Android/PlayscapePublishingKit
  * /Assets/Plugins/Playscape
+ * /Assets/Temp
+ * /Assets/StreamingAssets/fonts
+ * /Assets/StreamingAssets/level_up_icons
+ * /Assets/StreamingAssets/playscape
+ * /Assets/StreamingAssets/playscape_bootstrap
+ * /Assets/StreamingAssets/WelcomeMessage
 1. Unzip the SDK files to a temporary folder<br></br>
 1. Import _PlayscapePublishingKit.unitypackage_ as a Custom Package (or drag and drop it to your "Assets" folder under the "Project" Window)
 1. Import all the package's items by pressing "All" and then "Import". **IMPORTANT NOTE: If you already have an AndroidManifest.xml file under /Assets/Plugins/Android, uncheck it before pressing "Import"**
