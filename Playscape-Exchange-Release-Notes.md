@@ -1,5 +1,13 @@
 This version introduces the following features:<br></br>
 
+##1.17 (26/1/2016) - Patch to fix Vungle video issue
+
+Unity Version: 1.17.433<br>
+Cocos2dx Version: 1.17.363<br>
+Native-Android Version:1.17.339<br>
+
+An issue with Vungle videos returning with skipped state although video was shown successfully.
+
 ##1.17 (13/1/2016)
 Unity Version: 1.17.411<br>
 Cocos2dx Version: 1.17.361<br>
