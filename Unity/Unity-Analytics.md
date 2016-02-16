@@ -193,4 +193,49 @@ eventAttrs["MonstersKilled"] = 200;
 Report.Instance.ReportEvent("ReachedCheckPoint", eventAttrs);
 ```
 
+### Notifications - Optional, Advanced
+
+[Back to top](#top)
+
+Many games make use of a notification system. Notifications systems are used for many purposes including:
+* Improving retention - calling users to come back and use the application
+* Increasing sales - by displaying information about sales and promotion
+* Cross-promotion - moving dormant users to other applications
+
+There are two methods that should be used:
+
+* ReportNotificationDisplayed - should be called when a notification is displayed
+* ReportNotificationClicked - should be called when a notification is clicked
+
+Each of the methods have consists of the following parameters
+
+| Argument | Description | Possible Values |
+|----------|-------------|-----------------|
+| promotedGame | The package name or bundle identifier of the promoted games. This is most often the running game, but if cross-promotion is used, then the package name/bundle identifier of the cross-promoted game should be used | Either Android package name of iOS Bundle ID |
+| icon | A readable name of the icon used in the notification | Either the icon name or "default" if the application use default application icon is used |
+| action | Describes what happens when the notification is clicked | **market** - The notification takes the user to Google Play/the appstore |
+||| **open_url** - The notification opens the browser |
+||| **launch** - The notification launches the app (specified by promoted-game) |
+| notificationId | A readable caption of the notification type | for instance, if the notification is promoting a weekend sale, then "weekend sale" could be a good choice |
+```C#
+/// <summary>
+/// Called to indicate a notification is displayed
+/// </summary>
+/// <param name="promotedGame">The promoted game</param>
+/// <param name="icon">The icon used by the notification</param>
+/// <param name="action">"market", "open_url" or "launch"</param>
+/// <param name="notificationId">A readable caption of the notification type</param>
+public void ReportNotificationDisplayed(string promotedGame, string icon, string action,string notificationId) 
+```
+
+```C#
+/// <summary>
+/// Called to indicate a notification is clicked
+/// </summary>
+/// <param name="promotedGame">The promoted game</param>
+/// <param name="icon">The icon used by the notification</param>
+/// <param name="action">"market", "open_url" or "launch"</param>
+/// <param name="notificationId">A readable caption of the notification type</param>
+public void ReportNotificationClicked(string promotedGame, string icon, string action,string notificationId) 
+```
 [Back to top](#top)
