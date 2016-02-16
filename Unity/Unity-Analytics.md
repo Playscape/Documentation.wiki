@@ -207,7 +207,7 @@ There are two methods that should be used:
 * ReportNotificationDisplayed - should be called when a notification is displayed
 * ReportNotificationClicked - should be called when a notification is clicked
 
-Each of the methods have consists of the following parameters
+Each of the methods consists of the following parameters:
 
 | Argument | Description | Possible Values |
 |----------|-------------|-----------------|
