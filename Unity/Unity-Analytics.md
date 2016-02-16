@@ -216,7 +216,7 @@ Each of the methods consists of the following parameters:
 | action | Describes what happens when the notification is clicked | **market** - The notification takes the user to Google Play/the appstore |
 ||| **open_url** - The notification opens the browser |
 ||| **launch** - The notification launches the app (specified by promoted-game) |
-| notificationId | A readable caption of the notification type | for instance, if the notification is promoting a weekend sale, then "weekend sale" could be a good choice |
+| notificationId | A readable caption of the notification type | for instance, if the notification is promoting a weekend sale, then "weekend_sale" could be a good choice; If a crafting system is implemented than "pets_are_ready" could be used; If the retention campaign is more generic then "3_days_inactive", for example, might be the better fit. |
 ```C#
 /// <summary>
 /// Called to indicate a notification is displayed
