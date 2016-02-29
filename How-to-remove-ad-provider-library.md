@@ -4,7 +4,7 @@ Playscape SDK uses different ad providers. If you won't use some of ad providers
 ##### 2. Go to [SDK third-party libs folder] (#sdk-third-party-libs-folder)
 ##### 3. [Remove] (#remove-providers-you-dont-need) providers you don't need
 
-### SDK third-party libs folder 
+###### SDK third-party libs folder 
 
 | Provider name | Files to remove |
 |---|--- |
@@ -12,7 +12,7 @@ Playscape SDK uses different ad providers. If you won't use some of ad providers
 | Unity | $PROJECT_ROOT/Assets/Plugins/Android/PlayscapePublishingKit/libs |
 | Android Native | PlayscapePubkitAndroid/libproject/libs |
 
-### Remove providers you don't need
+###### Remove providers you don't need
 
 | Provider name | Files to remove |
 |---|--- |
