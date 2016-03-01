@@ -1,7 +1,7 @@
+Playscape SDK uses different ad providers. If you won't use some of ad providers which included in Playscape SDK package you can exclude them. Also, as ad provider SDKs become larger the [65k methods issue] (https://github.com/Playscape/Documentation/wiki/Solving-Error---Too-many-method-references---max-is-65536) might appear. To fix this issue you can remove some ad providers and decrease method references amount by following next steps:
+
 Steps to remove Ad providers
 ---
-Playscape SDK uses different ad providers. If you won't use some of ad providers which included in Playscape SDK package you can exclude them by following these steps:
-
 1. [Intergate] (https://github.com/Playscape/Documentation/wiki/technical-integration-guide) Playscape SDK 
 2. [Go] (#sdk-third-party-libs-folder) to SDK third-party libs folder
 3. [Remove] (#remove-providers-you-dont-need) providers you don't need
