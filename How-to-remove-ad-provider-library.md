@@ -1,4 +1,4 @@
-Playscape SDK uses different ad providers. If you won't use some of ad providers which included in Playscape SDK package you can exclude them. Also, as ad provider SDKs become larger the [65k methods issue] (https://github.com/Playscape/Documentation/wiki/Solving-Error---Too-many-method-references---max-is-65536) might appear. To fix this issue you can remove some ad providers and decrease method references amount by following next steps:
+Playscape SDK uses different ad providers. If your app is not using some ad formats, or if you are required to reduce either the APK size or the number of method (see [65k methods issue] (https://github.com/Playscape/Documentation/wiki/Solving-Error---Too-many-method-references---max-is-65536)), you can exclude one or more ad providers.
 
 Steps to remove Ad providers
 ---
