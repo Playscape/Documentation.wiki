@@ -4,7 +4,7 @@ Steps to remove Ad providers
 ---
 1. [Intergate] (https://github.com/Playscape/Documentation/wiki/technical-integration-guide) Playscape SDK 
 2. [Go] (#sdk-third-party-libs-folder) to SDK third-party libs folder
-3. [Remove] (#remove-providers-you-dont-need) providers you don't need
+3. [Remove] (#remove-desired-ad-providers) the desired ad providers
 
 SDK third-party libs folder 
 ---
@@ -14,7 +14,7 @@ SDK third-party libs folder
 | Unity | $PROJECT_ROOT/Assets/Plugins/Android/PlayscapePublishingKit/libs |
 | Android Native | PlayscapePubkitAndroid/libproject/libs |
 
-Remove providers you don't need
+Remove desired ad providers
 ---
 | Provider name | Files to remove |
 |---|--- |
