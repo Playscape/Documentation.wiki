@@ -1,7 +1,8 @@
-To fix issue you have to perform next steps:
+Playscape SDK does not support Google Play Game Services (GPGS) unity plugin 0.9.31 out of the box.
+If you wish to use this version of GPGS please follow the next steps to work around the issue:
 
-1. Make sure that you use unity 5.3 and google-play-services unity plugin 0.9.31
-2. In file located at path `<path_to_your_game>/ProjectSettings/GoogleDependencyGooglePlayGames.xml` add Playscape dependencies:
+1. Make sure that you use unity 5.3 and Google PlayG Game Services unity plugin 0.9.31
+2. In the file located at path `<path_to_your_game>/ProjectSettings/GoogleDependencyGooglePlayGames.xml` add Playscape dependencies:
 
 	```xml
 	<dependency>
@@ -26,7 +27,7 @@ To fix issue you have to perform next steps:
 	</dependency>
 	```
 	
-- If you want to add your own dependency from google-play-services. Insert next block in `<path_to_your_game>/ProjectSettings/GoogleDependencyGooglePlayGames.xml`:
+- If you want to add additional dependencies from google-play-services, insert the next block in `<path_to_your_game>/ProjectSettings/GoogleDependencyGooglePlayGames.xml`:
 	
 	```xml
 	<dependency>
@@ -36,7 +37,7 @@ To fix issue you have to perform next steps:
 	</dependency>
 	```
 
-- For instance. If you want to include `login`, `leaderboard` and `achievment` modules. Add next lines into `<path_to_your_game>/ProjectSettings/GoogleDependencyGooglePlayGames.xml`:
+- For instance. If you want to include `login`, `leaderboard` and `achievment` modules, add the next lines into `<path_to_your_game>/ProjectSettings/GoogleDependencyGooglePlayGames.xml`:
 
 	```xml
 	<dependency>
@@ -51,7 +52,7 @@ To fix issue you have to perform next steps:
 	</dependency>
 	```
 
-3. Remove next code blocks from `<your_proejct_path>/Assets/Plugins/Android/PlayscapeManifestFragments/PlayscapeAndroidManifest.xml` and `<your_proejct_path>/Assets/Plugins/Android/PlayscapeManifestFragments/PlayscapeWithoutExchangeAndroidManifest.xml`:
+3. Remove the next code blocks from `<your_proejct_path>/Assets/Plugins/Android/PlayscapeManifestFragments/PlayscapeAndroidManifest.xml` and `<your_proejct_path>/Assets/Plugins/Android/PlayscapeManifestFragments/PlayscapeWithoutExchangeAndroidManifest.xml`:
 	```xml
 		<activity
 			android:name="com.google.android.gms.ads.AdActivity"
@@ -66,3 +67,4 @@ To fix issue you have to perform next steps:
 	
 4. In Unity open `Window->Playscape->Playscape PubKit Configuration...` and click `Apply Changes` button
 5. Build your game
+6. Success!
