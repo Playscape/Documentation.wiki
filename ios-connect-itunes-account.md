@@ -2,7 +2,7 @@ The following article explains in details how to grant Crystal-Ball with access 
 
 > Please Note
 >- On iTunes Connect only users with an Admin role can create other iTunes Connect users or modify user roles 
->- Users with the App Manager role can create new users, but only for the apps they already manage._
+>- Users with the App Manager role can create new users, but only for the apps they already manage.
 
 1. Sign in to iTunes Connect as a user with the appropriate role.
 1. On the iTunes Connect homepage, click Users and Roles.
