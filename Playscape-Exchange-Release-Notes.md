@@ -1,4 +1,19 @@
-This version introduces the following features:<br></br>
+##1.18 (27/3/2016)
+Unity Version: 1.18.593<br>
+Cocos2dx Version: 1.18.509<br>
+Native-Android Version:1.18.484
+
+This SDK version contains the following:
+
+1. The ad mediation logic was enhanced to yield higher eCPMs.
+
+1. Specific Ad providers can now be disabled. This is an advance feature that can be used reduce the amount of methods and solve the 65K max methods in android. Please consult with Alphagame team directly regarding usage of this feature before using it. (details regarding the usage can be found [here](https://github.com/Playscape/Documentation/wiki/How-to-remove-ad-provider-library))
+
+1. Several bugs were fixed
+   1. A few minor issues related to ad networks integration
+   1. Session IDs were not reported in consistent manner
+   1. Advertising ID was not reported on all event calls
+   1. Event data was not purged to log on some edge cases
 
 ##1.17 (13/1/2016)
 Unity Version: 1.17.411<br>
