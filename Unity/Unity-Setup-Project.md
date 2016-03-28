@@ -18,6 +18,10 @@ In order to add the Publishing Kit to your game please follow the following step
 1. If you are upgrading from a previous version of the PublishingKit please delete the following folders:
  * /Assets/Plugins/Android/PlayscapeManifestFragments
  * /Assets/Plugins/Android/PlayscapePublishingKit
+ * /Assets/Plugins/iOS/libplayscape_pubkit_lib.a
+ * /Assets/Plugins/iOS/libplayscape_utils.a
+ * /Assets/Plugins/iOS/libpRemoteLogger.a
+ * /Assets/Plugins/iOS/playscape_config.plist_fragment
  * /Assets/Plugins/Playscape
  * /Assets/Temp
  * /Assets/StreamingAssets/fonts
